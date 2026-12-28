@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Política de Privacidad — SIGEUN+ Asistente Estudiantil (BAXTOR)</title>
+  <link rel="icon" type="image/png" href="assets/logo.png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html">
+        <img src="assets/logo.png" alt="Logo SIGEUN+" />
+        <span>
+          SIGEUN+
+          <small>BY BAXTOR</small>
+        </span>
+      </a>
+      <nav class="nav-links">
+        <a href="index.html">Inicio</a>
+        <a href="privacidad.html" style="color:#5eead4;">Privacidad</a>
+        <a class="btn btn-primary" style="padding:8px 15px;font-size:13px;" href="https://chromewebstore.google.com/detail/dnodagdmddpmgihldccjgeapmhehnfec" target="_blank" rel="noopener noreferrer">Chrome Web Store</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <article class="doc-box">
+      <span class="tag">Política de Privacidad</span>
+      <h1>Política de Privacidad de SIGEUN+ Asistente Estudiantil</h1>
+      <p style="color:#94a3b8;font-size:13.5px;">Última actualización: 28 de diciembre de 2026 · Desarrollador: <strong>BAXTOR</strong></p>
+
+      <div class="callout">
+        <strong>Resumen en lenguaje claro:</strong> SIGEUN+ funciona de forma local en tu navegador.
+        <strong>Nunca recopilamos, vendemos ni transmitimos tus contraseñas, notas ni archivos personales</strong> a servidores propios ni de terceros.
+      </div>
+
+      <h2>1. Información que almacena la extensión (exclusivamente local)</h2>
+      <p>La extensión utiliza únicamente el almacenamiento local de tu navegador (<code>chrome.storage.local</code>) para guardar:</p>
+      <ul>
+        <li>Tus preferencias visuales y de módulos (por ejemplo, Modo Oscuro activado o desactivado).</li>
+        <li>Alias o nombres opcionales que tú mismo asignas a tus cuentas de inicio de sesión (<strong>nunca</strong> almacena contraseñas).</li>
+        <li>Caché local de códigos de asignaturas aprobadas para mostrar cursos desbloqueados en la vista de Currícula.</li>
+        <li>Estado de activación de tu licencia cuando aplique una función PRO.</li>
+      </ul>
+      <p>Puedes borrar todos estos datos en cualquier momento desinstalando la extensión o limpiando sus datos desde Chrome.</p>
+
+      <h2>2. Permisos utilizados</h2>
+      <ul>
+        <li><code>storage</code>: Guarda localmente tus preferencias, alias definidos por ti y caché de currícula.</li>
+        <li><code>https://sigeun.unam.edu.pe/*</code>: Permite aplicar el Modo Oscuro y las herramientas académicas exclusivamente dentro del portal SIGEUN.</li>
+        <li><strong>Google Drive API (opcional, alcance <code>drive.file</code> en versiones futuras):</strong> Si el usuario decide conectar voluntariamente su cuenta de Google para subir archivos mayores a 30 MB, la extensión solicitará únicamente el permiso restringido por archivo <code>https://www.googleapis.com/auth/drive.file</code>. Esto permite crear únicamente las carpetas y archivos que el propio usuario sube desde la extensión, sin leer, modificar ni eliminar ningún otro archivo de su Google Drive.</li>
+      </ul>
+
+      <h2>3. Uso de datos de APIs de Google (Google API Services User Data Policy)</h2>
+      <p>
+        El uso y transferencia de información recibida desde las APIs de Google por parte de <strong>SIGEUN+ Asistente Estudiantil</strong>
+        cumple estrictamente con la
+        <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener noreferrer">
+          Política de Datos de Usuario de los Servicios de API de Google
+        </a>, incluidos los requisitos de <strong>Uso Limitado (Limited Use)</strong>.
+      </p>
+      <ul>
+        <li>Los archivos seleccionados por el usuario se transfieren directamente desde su navegador hacia su propia cuenta de Google Drive mediante HTTPS oficial de Google.</li>
+        <li>BAXTOR no almacena, inspecciona ni tiene acceso a los archivos ni a los tokens de Google del usuario en ningún servidor externo.</li>
+        <li>Los datos obtenidos de Google nunca se utilizan para publicidad, perfilado ni entrenamiento de modelos de inteligencia artificial.</li>
+      </ul>
+
+      <h2>4. Independencia</h2>
+      <p>
+        <strong>SIGEUN+ Asistente Estudiantil</strong> es una herramienta estudiantil independiente creada por <strong>BAXTOR</strong> y no tiene afiliación oficial con ninguna universidad ni con Google LLC.
+      </p>
+
+      <h2>5. Contacto</h2>
+      <p>
+        Si tienes preguntas sobre esta Política de Privacidad o deseas soporte técnico, escríbenos a:
+        <a href="mailto:choque2105@gmail.com">choque2105@gmail.com</a>.
+      </p>
+    </article>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-links">
+        <a href="index.html">← Volver al inicio</a>
+        <a href="https://chromewebstore.google.com/detail/dnodagdmddpmgihldccjgeapmhehnfec" target="_blank" rel="noopener noreferrer">Chrome Web Store</a>
+      </div>
+      <p>© 2026 BAXTOR · SIGEUN+ Asistente Estudiantil</p>
+    </div>
+  </footer>
+</body>
+</html>
