@@ -4,13 +4,16 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>SIGEUN+ Asistente Estudiantil v1.3 — by BAXTOR</title>
-  <meta name="description" content="Potencia tu Aula Virtual y Módulo Estudiante en SIGEUN: Salvavidas Anti-30 MB y Drive Rápido, Radar de Tareas, PPA, Currícula Inteligente, Trámites, Simulador de Notas, Horario PNG/.ics y Modo Oscuro." />
+  <meta name="description" content="Potencia tu Aula Virtual y Módulo Estudiante en SIGEUN para cualquier carrera: Salvavidas Anti-30 MB y Drive Rápido, Radar de Tareas, PPA, Currícula Inteligente, Trámites, Simulador de Notas, Horario PNG/.ics y Modo Oscuro." />
   <link rel="icon" type="image/png" href="assets/logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=PT+Sans:wght@400;700&family=Schibsted+Grotesk:wght@700;800&family=Source+Code+Pro:wght@600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <!-- SVG Sprite with exact SIGEUN Material Design Icons (<mat-icon> set) -->
-  <svg xmlns="http://www.w3.org/2000/svg" style="display:none;">
+  <!-- SVG Sprite with exact SIGEUN Material Design Icons -->
+  <svg xmlns="http://www.w3.org/2000/svg" style="display:none;" aria-hidden="true">
     <symbol id="ic-bolt" viewBox="0 0 24 24"><path d="M7 2v11h3v9l7-12h-4l4-8z"/></symbol>
     <symbol id="ic-redeem" viewBox="0 0 24 24"><path d="M20 6h-2.18c.11-.31.18-.65.18-1a2.996 2.996 0 0 0-5.5-1.65l-.5.67-.5-.68C10.96 2.54 10.05 2 9 2 7.34 2 6 3.34 6 5c0 .35.07.69.18 1H4c-1.11 0-1.99.89-1.99 2L2 19c0 1.11.89 2 2 2h16c1.11 0 2-.89 2-2V8c0-1.11-.89-2-2-2zm-5-2c.55 0 1 .45 1 1s-.45 1-1 1-1-.45-1-1 .45-1 1-1zM9 4c.55 0 1 .45 1 1s-.45 1-1 1-1-.45-1-1 .45-1 1-1zm11 15H4v-2h16v2zm0-5H4V8h5.08L7 10.83 8.62 12 11 8.76l1-1.36 1 1.36L15.38 12 17 10.83 14.92 8H20v6z"/></symbol>
     <symbol id="ic-school" viewBox="0 0 24 24"><path d="M5 13.18v4L12 21l7-3.82v-4L12 17l-7-3.82zM12 3 1 9l11 6 9-4.91V17h2V9L12 3z"/></symbol>
@@ -18,435 +21,503 @@
     <symbol id="ic-moon" viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 0 9 9c0-.46-.04-.92-.1-1.36a5.389 5.389 0 0 1-4.4 2.26 5.403 5.403 0 0 1-3.14-9.8c-.44-.06-.9-.1-1.36-.1z"/></symbol>
     <symbol id="ic-shield" viewBox="0 0 24 24"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm-2 16l-4-4 1.41-1.41L10 14.17l6.59-6.59L18 9l-8 8z"/></symbol>
     <symbol id="ic-zip" viewBox="0 0 24 24"><path d="M20 6h-8l-2-2H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V8c0-1.1-.9-2-2-2zm-2 6h-2v2h2v2h-2v2h-2v-2h2v-2h-2v-2h2v-2h-2V8h2v2h2v2z"/></symbol>
-    <symbol id="ic-link" viewBox="0 0 24 24"><path d="M3.9 12c0-1.71 1.39-3.1 3.1-3.1h4V7H7c-2.76 0-5 2.24-5 5s2.24 5 5 5h4v-1.9H7c-1.71 0-3.1-1.39-3.1-3.1zM8 13h8v-2H8v2zm9-6h-4v1.9h4c1.71 0 3.1 1.39 3.1 3.1s-1.39 3.1-3.1 3.1h-4V17h4c2.76 0 5-2.24 5-5s-2.24-5-5-5z"/></symbol>
     <symbol id="ic-radar" viewBox="0 0 24 24"><path d="M7.58 4.08L6.15 2.65C3.75 4.48 2.17 7.3 2.03 10.5h2c.15-2.65 1.51-4.97 3.55-6.42zm12.39 6.42h2c-.15-3.2-1.73-6.02-4.12-7.85l-1.42 1.43c2.02 1.45 3.39 3.77 3.54 6.42zM18 11c0-3.07-1.64-5.64-4.5-6.32V4c0-.83-.67-1.5-1.5-1.5s-1.5.67-1.5 1.5v.68C7.63 5.36 6 7.92 6 11v5l-2 2v1h16v-1l-2-2v-5zm-6 11c.14 0 .27-.01.4-.04.65-.14 1.18-.58 1.44-1.18.1-.24.15-.5.15-.78h-4c.01 1.1.9 2 2.01 2z"/></symbol>
     <symbol id="ic-book" viewBox="0 0 24 24"><path d="M18 2H6c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zM6 4h5v8l-2.5-1.5L6 12V4z"/></symbol>
-    <symbol id="ic-folder-shared" viewBox="0 0 24 24"><path d="M20 6h-8l-2-2H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V8c0-1.1-.9-2-2-2zm-5 3c1.1 0 2 .9 2 2s-.9 2-2 2-2-.9-2-2 .9-2 2-2zm4 8h-8v-1c0-1.33 2.67-2 4-2s4 .67 4 2v1z"/></symbol>
-    <symbol id="ic-folder-open" viewBox="0 0 24 24"><path d="M20 6h-8l-2-2H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V8c0-1.1-.9-2-2-2zm0 12H4V8h16v10z"/></symbol>
     <symbol id="ic-chart" viewBox="0 0 24 24"><path d="M5 9.2h3V19H5zM10.6 5h2.8v14h-2.8zm5.6 8H19v6h-2.8z"/></symbol>
-    <symbol id="ic-trending" viewBox="0 0 24 24"><path d="M16 6l2.29 2.29-4.88 4.88-4-4L2 16.59 3.41 18l6-6 4 4 6.3-6.29L22 12V6z"/></symbol>
     <symbol id="ic-assignment" viewBox="0 0 24 24"><path d="M19 3h-4.18C14.4 1.84 13.3 1 12 1c-1.3 0-2.4.84-2.82 2H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-7 0c.55 0 1 .45 1 1s-.45 1-1 1-1-.45-1-1 .45-1 1-1zm2 14H7v-2h7v2zm3-4H7v-2h10v2zm0-4H7V7h10v2z"/></symbol>
     <symbol id="ic-calendar" viewBox="0 0 24 24"><path d="M20 3h-1V1h-2v2H7V1H5v2H4c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm0 18H4V8h16v13z"/></symbol>
-    <symbol id="ic-event" viewBox="0 0 24 24"><path d="M17 12h-5v5h5v-5zM16 1v2H8V1H6v2H5c-1.11 0-1.99.9-1.99 2L3 19a2 2 0 0 0 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2h-1V1h-2zm3 18H5V8h14v11z"/></symbol>
     <symbol id="ic-calc" viewBox="0 0 24 24"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-5.97 4.06L14.09 6l1.41 1.41L16.91 6l1.06 1.06-1.41 1.41 1.41 1.41-1.06 1.06-1.41-1.4-1.41 1.41-1.06-1.06 1.41-1.41-1.41-1.42zm-6.78.66h5v1.5h-5v-1.5zM11.5 16h-2v2H8v-2H6v-1.5h2v-2h1.5v2h2V16zm6.5 1.25h-5v-1.5h5v1.5zm0-2.5h-5v-1.5h5v1.5z"/></symbol>
-    <symbol id="ic-tramite" viewBox="0 0 24 24"><path d="M17 19.22H5V7h7V5H5c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2v-7h-2v7.22zM19 2h-2v3h-3v2h3v3h2V7h3V5h-3V2zM7 9h8v2H7zm0 3v2h8v-2H7zm0 3h8v2H7z"/></symbol>
-    <symbol id="ic-mood" viewBox="0 0 24 24"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8zm3.5-9c.83 0 1.5-.67 1.5-1.5S16.33 8 15.5 8 14 8.67 14 9.5s.67 1.5 1.5 1.5zm-7 0c.83 0 1.5-.67 1.5-1.5S9.33 8 8.5 8 7 8.67 7 9.5 7.67 11 8.5 11zm3.5 6.5c2.33 0 4.31-1.46 5.11-3.5H6.89c.8 2.04 2.78 3.5 5.11 3.5z"/></symbol>
-    <symbol id="ic-person" viewBox="0 0 24 24"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></symbol>
     <symbol id="ic-check" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></symbol>
-    <symbol id="ic-star" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></symbol>
-    <symbol id="ic-lock" viewBox="0 0 24 24"><path d="M18 8h-1V6c0-2.76-2.24-5-5-5S7 3.24 7 6v2H6c-1.1 0-2 .9-2 2v10c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V10c0-1.1-.9-2-2-2zm-6 9c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2zm3.1-9H8.9V6c0-1.71 1.39-3.1 3.1-3.1 1.71 0 3.1 1.39 3.1 3.1v2z"/></symbol>
     <symbol id="ic-key" viewBox="0 0 24 24"><path d="M12.65 10C11.83 7.67 9.61 6 7 6c-3.31 0-6 2.69-6 6s2.69 6 6 6c2.61 0 4.83-1.67 5.65-4H17v4h4v-4h2v-4H12.65zM7 14c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2z"/></symbol>
-    <symbol id="ic-image" viewBox="0 0 24 24"><path d="M21 19V5c0-1.1-.9-2-2-2H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2zM8.5 13.5l2.5 3.01L14.5 12l4.5 6H5l3.5-4.5z"/></symbol>
+    <symbol id="ic-groups" viewBox="0 0 24 24"><path d="M16 11c1.66 0 2.99-1.34 2.99-3S17.66 5 16 5c-1.66 0-3 1.34-3 3s1.34 3 3 3zm-8 0c1.66 0 2.99-1.34 2.99-3S9.66 5 8 5C6.34 5 5 6.34 5 8s1.34 3 3 3zm0 2c-2.33 0-7 1.17-7 3.5V19h14v-2.5c0-2.33-4.67-3.5-7-3.5zm8 0c-.29 0-.62.02-.97.05 1.16.84 1.97 1.97 1.97 3.45V19h6v-2.5c0-2.33-4.67-3.5-7-3.5z"/></symbol>
+    <symbol id="ic-menu" viewBox="0 0 24 24"><path d="M3 18h18v-2H3v2zm0-5h18v-2H3v2zm0-7v2h18V6H3z"/></symbol>
+    <symbol id="ic-close" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></symbol>
+    <symbol id="ic-apps" viewBox="0 0 24 24"><path d="M4 8h4V4H4v4zm6 12h4v-4h-4v4zm-6 0h4v-4H4v4zm0-6h4v-4H4v4zm6 0h4v-4h-4v4zm6-10v4h4V4h-4zm-6 4h4V4h-4v4zm6 6h4v-4h-4v4zm0 6h4v-4h-4v4z"/></symbol>
+    <symbol id="ic-sync" viewBox="0 0 24 24"><path d="M12 4V1L8 5l4 4V6c3.31 0 6 2.69 6 6 0 1.01-.25 1.97-.7 2.8l1.46 1.46A7.93 7.93 0 0 0 20 12c0-4.42-3.58-8-8-8zm0 14c-3.31 0-6-2.69-6-6 0-1.01.25-1.97.7-2.8L5.24 7.74A7.93 7.93 0 0 0 4 12c0 4.42 3.58 8 8 8v3l4-4-4-4v3z"/></symbol>
   </svg>
 
   <!-- NAVBAR -->
   <header class="nav">
     <div class="container nav-inner">
-      <a class="brand" href="index.html">
+      <a class="brand" href="#top">
         <img src="assets/logo.png" alt="Logo SIGEUN+" />
-        <span>
-          SIGEUN+ <span class="ver-chip">v1.3</span>
-          <small>BY BAXTOR</small>
+        <span class="brand-text">
+          <span class="brand-title">SIGEUN+ v1.3</span>
+          <span class="brand-sub">BY BAXTOR</span>
         </span>
       </a>
-      <nav class="nav-links">
-        <a href="#funciones">Todo lo que incluye</a>
+
+      <nav class="nav-links" aria-label="Navegación principal">
+        <a href="#todas-las-carreras">Todas las carreras</a>
+        <a href="#funciones">Funciones</a>
+        <a href="#demo-vivo">Demo en Vivo</a>
+        <a href="#planes">Planes</a>
+        <a href="#faq">FAQ</a>
+        <a href="privacidad.html">Privacidad</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a class="btn btn-primary btn-sm" href="https://chromewebstore.google.com/detail/dnodagdmddpmgihldccjgeapmhehnfec" target="_blank" rel="noopener noreferrer">
+          <svg class="micon micon-sm" aria-hidden="true"><use href="#ic-bolt"/></svg>
+          <span class="nav-cta-text">Instalar en Chrome</span>
+        </a>
+        <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-expanded="false" aria-controls="mobile-menu" aria-label="Abrir menú de navegación">
+          <svg class="micon" aria-hidden="true"><use href="#ic-menu"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-menu" id="mobile-menu" hidden>
+      <nav class="mobile-menu-links" aria-label="Navegación móvil">
+        <a href="#todas-las-carreras">Todas las carreras</a>
+        <a href="#funciones">Funciones</a>
         <a href="#aula-virtual">Aula Virtual</a>
         <a href="#mod-estudiante">Módulo Estudiante</a>
         <a href="#demo-vivo">Demo en Vivo</a>
         <a href="#planes">Planes</a>
-        <a href="privacidad.html">Privacidad</a>
-        <a class="btn btn-primary btn-sm" href="https://chromewebstore.google.com/detail/dnodagdmddpmgihldccjgeapmhehnfec" target="_blank" rel="noopener noreferrer">
-          <svg class="micon micon-sm"><use href="#ic-bolt"/></svg>
-          <span>Instalar en Chrome</span>
-        </a>
+        <a href="#faq">Preguntas frecuentes</a>
+        <a href="privacidad.html">Política de Privacidad</a>
       </nav>
     </div>
   </header>
 
-  <main>
+  <main id="top">
     <!-- ================= HERO ================= -->
     <section class="hero">
       <div class="container">
-        <div class="pill">
-          <svg class="micon micon-sm"><use href="#ic-redeem"/></svg>
-          <span>Actualización v1.3 · Pase PRO Completo GRATIS hasta el 21 de Mayo</span>
-        </div>
-        <h1>Tu portal SIGEUN y Aula Virtual,<br /><span>nivel PRO.</span></h1>
-        <p class="hero-lead">
-          Iconografía nativa fiel al portal, <strong>Modo Oscuro</strong> en 1 clic, <strong>Salvavidas Anti-30 MB</strong> en tus tareas y recursos,
-          <strong>PPA automático</strong>, <strong>Currícula Inteligente</strong>, <strong>Trámites</strong> y <strong>Radar de Entregas</strong>.
-        </p>
+        <div class="hero-top">
+          <div class="promo-pill">
+            <svg class="micon micon-sm" aria-hidden="true"><use href="#ic-redeem"/></svg>
+            <span>Actualización v1.3 · Pase PRO Completo GRATIS hasta el 21 de Mayo</span>
+          </div>
 
-        <div class="hero-badges">
-          <span class="trust-chip"><svg class="micon micon-sm"><use href="#ic-shield"/></svg> 100% Local · Cero contraseñas</span>
-          <span class="trust-chip"><svg class="micon micon-sm"><use href="#ic-moon"/></svg> Modo Oscuro (Alt + D)</span>
-          <span class="trust-chip"><svg class="micon micon-sm"><use href="#ic-zip"/></svg> Salvavidas &lt; 30 MB + Drive</span>
-          <span class="trust-chip"><svg class="micon micon-sm"><use href="#ic-bolt"/></svg> Actualización automática</span>
-        </div>
+          <h1>Tu portal SIGEUN y Aula Virtual, nivel PRO.</h1>
 
-        <div class="hero-actions">
-          <a class="btn btn-primary" href="https://chromewebstore.google.com/detail/dnodagdmddpmgihldccjgeapmhehnfec" target="_blank" rel="noopener noreferrer">
-            <svg class="micon"><use href="#ic-bolt"/></svg>
-            <span>Instalar gratis en Chrome Web Store →</span>
-          </a>
-          <a class="btn" href="#demo-vivo">
-            <svg class="micon"><use href="#ic-calc"/></svg>
-            <span>Probar Demo en Vivo ↓</span>
-          </a>
-        </div>
-        <div class="compat-note">Compatible con Google Chrome, Brave, Microsoft Edge y Opera · Haz clic en cualquier captura real para ampliarla</div>
+          <p class="hero-lead">
+            Comprime entregas mayores a 30 MB, calcula tu PPA real al instante, planifica tu matrícula con Currícula Inteligente y activa Modo Oscuro en todo el portal. <strong>Funciona en todas las carreras que usan SIGEUN</strong>, 100% local en tu navegador.
+          </p>
 
-        <!-- 3 HD PROMO GALLERY WITH REAL SCREENSHOTS -->
-        <div class="showcase-grid-3">
-          <div class="shot-card" data-lightbox="assets/captura-1.png">
-            <img src="assets/captura-1.png" alt="SIGEUN+ v1.3 Capturas Reales: Historial PPA, Menú v1.3 y Panel Rápido" />
-            <div class="shot-caption">
-              <span><svg class="micon micon-sm"><use href="#ic-chart"/></svg> PPA Real, Menú v1.3 y Panel Rápido</span>
-              <span>Ampliar ↗</span>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="https://chromewebstore.google.com/detail/dnodagdmddpmgihldccjgeapmhehnfec" target="_blank" rel="noopener noreferrer">
+              <svg class="micon" aria-hidden="true"><use href="#ic-bolt"/></svg>
+              <span>Instalar gratis en Chrome Web Store →</span>
+            </a>
+            <a class="btn" href="#demo-vivo">
+              <svg class="micon" aria-hidden="true"><use href="#ic-calc"/></svg>
+              <span>Probar Demo en Vivo ↓</span>
+            </a>
+          </div>
+
+          <p class="compat-note">Compatible con Google Chrome, Brave, Microsoft Edge y Opera · Haz clic en cualquier captura real para ampliarla</p>
+
+          <div class="trust-strip">
+            <div class="trust-item">
+              <svg class="micon micon-sm" aria-hidden="true"><use href="#ic-shield"/></svg>
+              <span>100% Local · Cero contraseñas</span>
+            </div>
+            <div class="trust-item">
+              <svg class="micon micon-sm" aria-hidden="true"><use href="#ic-groups"/></svg>
+              <span>Para todas las carreras</span>
+            </div>
+            <div class="trust-item">
+              <svg class="micon micon-sm" aria-hidden="true"><use href="#ic-zip"/></svg>
+              <span>Salvavidas &lt; 30 MB + Drive</span>
+            </div>
+            <div class="trust-item">
+              <svg class="micon micon-sm" aria-hidden="true"><use href="#ic-moon"/></svg>
+              <span>Modo Oscuro (Alt + D)</span>
             </div>
           </div>
-          <div class="shot-card" data-lightbox="assets/captura-2.png">
-            <img src="assets/captura-2.png" alt="SIGEUN+ v1.3 Capturas Reales: Contenido 34 Semanas y Salvavidas 30 MB" />
-            <div class="shot-caption">
-              <span><svg class="micon micon-sm"><use href="#ic-zip"/></svg> Aula Virtual, Semanas y Salvavidas 30 MB</span>
-              <span>Ampliar ↗</span>
-            </div>
-          </div>
-          <div class="shot-card" data-lightbox="assets/captura-3.png">
-            <img src="assets/captura-3.png" alt="SIGEUN+ v1.3 Capturas Reales: Currícula Inteligente y Resumen de Trámites" />
-            <div class="shot-caption">
-              <span><svg class="micon micon-sm"><use href="#ic-assignment"/></svg> Currícula Inteligente y Mis Trámites</span>
-              <span>Ampliar ↗</span>
-            </div>
+        </div>
+
+        <!-- ASYMMETRIC REAL SCREENSHOTS GALLERY -->
+        <div class="hero-gallery">
+          <button
+            type="button"
+            class="shot-btn"
+            data-lightbox="assets/captura-1.png"
+            data-lightbox-alt="SIGEUN+ v1.3: Historial PPA, Menú v1.3 y Panel Rápido"
+          >
+            <span class="shot-img-wrap">
+              <img src="assets/captura-1.png" alt="Captura real SIGEUN+ v1.3: Historial PPA, Menú v1.3 y Panel Rápido" />
+            </span>
+            <span class="shot-meta">
+              <span>
+                <strong>PPA Real, Menú v1.3 y Panel Rápido</strong>
+                <small>Vista real en Módulo Estudiante</small>
+              </span>
+              <span class="shot-zoom-label">Ampliar ↗</span>
+            </span>
+          </button>
+
+          <div class="hero-gallery-stack">
+            <button
+              type="button"
+              class="shot-btn"
+              data-lightbox="assets/captura-2.png"
+              data-lightbox-alt="Aula Virtual: Contenido 34 Semanas y Salvavidas 30 MB"
+            >
+              <span class="shot-img-wrap">
+                <img src="assets/captura-2.png" alt="Captura real SIGEUN+ v1.3: Aula Virtual y Salvavidas 30 MB" />
+              </span>
+              <span class="shot-meta">
+                <span>
+                  <strong>Aula Virtual y Salvavidas 30 MB</strong>
+                  <small>Semanas en 1 clic y compresor ZIP</small>
+                </span>
+                <span class="shot-zoom-label">Ampliar ↗</span>
+              </span>
+            </button>
+
+            <button
+              type="button"
+              class="shot-btn"
+              data-lightbox="assets/captura-3.png"
+              data-lightbox-alt="Currícula Inteligente y Resumen de Trámites en S/"
+            >
+              <span class="shot-img-wrap">
+                <img src="assets/captura-3.png" alt="Captura real SIGEUN+ v1.3: Currícula Inteligente y Trámites" />
+              </span>
+              <span class="shot-meta">
+                <span>
+                  <strong>Currícula Inteligente y Trámites</strong>
+                  <small>Cursos desbloqueados y total en S/</small>
+                </span>
+                <span class="shot-zoom-label">Ampliar ↗</span>
+              </span>
+            </button>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- ================= TODO LO QUE INCLUYE SIGEUN+ (12 VISUAL CARDS WITH REAL SCREENSHOTS & NATIVE ICONS) ================= -->
+    <!-- ================= PARA TODAS LAS CARRERAS EN SIGEUN (NUEVO APARTADO) ================= -->
+    <section class="section" id="todas-las-carreras">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2 class="section-title">Funciona para todas las carreras que usan SIGEUN</h2>
+            <p class="section-sub">
+              Aunque veas ejemplos de Ingeniería en las capturas, SIGEUN+ no está limitado a ninguna escuela profesional. Si entras a <strong>SIGEUN</strong> (Aula Virtual o Módulo Estudiante), todas las herramientas se adaptan automáticamente a tu carrera, ciclo y plan de estudios.
+            </p>
+          </div>
+          <span class="chip chip-primary">
+            <svg class="micon micon-sm" aria-hidden="true"><use href="#ic-sync"/></svg>
+            Detección automática · 0 configuración
+          </span>
+        </div>
+
+        <div class="careers-layout">
+          <div class="careers-why">
+            <h3>¿Por qué sirve para cualquier estudiante?</h3>
+            <div class="why-list">
+              <div class="why-item">
+                <span class="icon-tile"><svg class="micon" aria-hidden="true"><use href="#ic-assignment"/></svg></span>
+                <div>
+                  <h4>Lee tu propia malla y créditos en vivo</h4>
+                  <p>No usa cursos fijos. Calcula tu PPA, avance porcentual y cursos desbloqueados leyendo directamente tu Historial Académico y Plan de Estudios dentro de tu navegador.</p>
+                </div>
+              </div>
+              <div class="why-item">
+                <span class="icon-tile"><svg class="micon" aria-hidden="true"><use href="#ic-zip"/></svg></span>
+                <div>
+                  <h4>Resuelve entregas pesadas de cualquier formato</h4>
+                  <p>Optimiza presentaciones <code>.pptx</code> con imágenes, informes <code>.docx</code>, expedientes PDF, hojas de cálculo, planos o enlaces ordenados de Google Drive.</p>
+                </div>
+              </div>
+              <div class="why-item">
+                <span class="icon-tile secondary"><svg class="micon" aria-hidden="true"><use href="#ic-school"/></svg></span>
+                <div>
+                  <h4>Útil desde 1.º ciclo hasta egresado</h4>
+                  <p>Te acompaña desde tu primer horario (PNG / Google Calendar) y Radar de Entregas hasta el control de trámites administrativos en <code>S/</code> y tu avance final.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="careers-grid">
+            <article class="career-card">
+              <div class="career-card-top">
+                <span class="icon-tile"><svg class="micon" aria-hidden="true"><use href="#ic-calc"/></svg></span>
+                <h4>Ingenierías y Arquitectura</h4>
+              </div>
+              <p>Comprime planos, informes de laboratorio y diapositivas pesadas (&gt;30 MB), simula tus notas parciales y controla prerrequisitos exigentes.</p>
+              <div class="career-tags">
+                <span class="chip">Civil</span>
+                <span class="chip">Sistemas</span>
+                <span class="chip">Minas</span>
+                <span class="chip">Ambiental</span>
+                <span class="chip">Agroindustrial</span>
+              </div>
+            </article>
+
+            <article class="career-card">
+              <div class="career-card-top">
+                <span class="icon-tile"><svg class="micon" aria-hidden="true"><use href="#ic-chart"/></svg></span>
+                <h4>Gestión, Economía y Negocios</h4>
+              </div>
+              <p>Visualiza tu PPA ponderado por ciclo, organiza entregas en Excel/PDF en el Radar y lleva el control exacto de pagos y trámites en <code>S/</code>.</p>
+              <div class="career-tags">
+                <span class="chip">Gestión Pública</span>
+                <span class="chip">Administración</span>
+                <span class="chip">Contabilidad</span>
+                <span class="chip">Economía</span>
+              </div>
+            </article>
+
+            <article class="career-card">
+              <div class="career-card-top">
+                <span class="icon-tile secondary"><svg class="micon" aria-hidden="true"><use href="#ic-book"/></svg></span>
+                <h4>Salud y Ciencias Naturales</h4>
+              </div>
+              <p>Reduce el peso de exposiciones cargadas de gráficos e imágenes clínicas, descarga tu horario HD para el celular y estudia de noche con <code>Alt + D</code>.</p>
+              <div class="career-tags">
+                <span class="chip">Medicina</span>
+                <span class="chip">Enfermería</span>
+                <span class="chip">Biología</span>
+                <span class="chip">Pesquería</span>
+              </div>
+            </article>
+
+            <article class="career-card">
+              <div class="career-card-top">
+                <span class="icon-tile secondary"><svg class="micon" aria-hidden="true"><use href="#ic-campus"/></svg></span>
+                <h4>Derecho, Educación y Humanidades</h4>
+              </div>
+              <p>Abre todas las semanas de lectura en 1 clic, filtra materiales por tipo de archivo y evita el cansancio visual con Modo Oscuro de alto contraste.</p>
+              <div class="career-tags">
+                <span class="chip">Derecho</span>
+                <span class="chip">Educación</span>
+                <span class="chip">Comunicación</span>
+                <span class="chip">Otras carreras</span>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <div class="careers-banner">
+          <p>
+            <svg class="micon" aria-hidden="true"><use href="#ic-check"/></svg>
+            <span><strong>¿Tu carrera usa la plataforma SIGEUN?</strong> Entonces ya eres compatible: instala la extensión, entra a tu portal como siempre y todo aparece listo.</span>
+          </p>
+          <a class="btn btn-primary btn-sm" href="https://chromewebstore.google.com/detail/dnodagdmddpmgihldccjgeapmhehnfec" target="_blank" rel="noopener noreferrer">
+            Instalar gratis →
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= FUNCIONES (SPOTLIGHT + MODULE TABS) ================= -->
     <section class="section" id="funciones">
       <div class="container">
-        <div class="section-eyebrow">
-          <span class="eyebrow-pill teal"><svg class="micon micon-sm"><use href="#ic-bolt"/></svg> 12 mejoras integradas con iconos nativos de SIGEUN</span>
-        </div>
-        <h2 class="section-title">Todo lo que incluye SIGEUN+</h2>
-        <p class="section-sub">Capturas reales de la versión 1.3 funcionando dentro de tu Aula Virtual y Módulo Estudiante, 100% local en tu navegador.</p>
-
-        <div class="module-tabs">
-          <button type="button" class="mod-tab active" data-mod-filter="all">
-            <svg class="micon micon-sm"><use href="#ic-bolt"/></svg> Ver Todo (12 herramientas)
-          </button>
-          <button type="button" class="mod-tab" data-mod-filter="av">
-            <svg class="micon micon-sm"><use href="#ic-school"/></svg> Aula Virtual (6)
-          </button>
-          <button type="button" class="mod-tab" data-mod-filter="est">
-            <svg class="micon micon-sm"><use href="#ic-campus"/></svg> Módulo Estudiante y General (6)
-          </button>
-        </div>
-
-        <!-- ==================== AULA VIRTUAL (6 TARJETAS VISUALES) ==================== -->
-        <div id="aula-virtual" data-mod-section="av">
-          <div class="module-group-header">
-            <span class="module-group-ico"><svg class="micon micon-lg"><use href="#ic-school"/></svg></span>
-            <h3>En tu Aula Virtual</h3>
-            <span>Entregas mayores a 30 MB, semanas en 1 clic, radar de vencimientos y repositorio en MB</span>
+        <div class="section-header">
+          <div>
+            <h2 class="section-title">Todo lo que incluye SIGEUN+</h2>
+            <p class="section-sub">Herramientas integradas con la iconografía nativa de SIGEUN para resolver los cuellos de botella reales del Aula Virtual y el Módulo Estudiante.</p>
           </div>
 
-          <div class="bento-grid">
-            <!-- AV 1: REAL SCREENSHOT MIS RECURSOS + COMPRIMIR ZIP + DRIVE (>30MB) -->
-            <article class="vcard vcard-highlight">
-              <div class="vcard-top">
-                <span class="ico-box"><svg class="micon micon-lg"><use href="#ic-folder-shared"/></svg></span>
-                <div class="vcard-head">
-                  <div class="vcard-badges">
-                    <span class="tag tag-new">Nuevo en v1.3</span>
-                    <span class="tag">Mis Recursos</span>
-                  </div>
-                  <h4>Compresor ZIP, Drive (&gt;30MB) y Buscador en MB</h4>
-                </div>
-              </div>
-              <p class="vcard-desc">
-                Botones directos para comprimir archivos pesados o crear entregas en Drive, buscador instantáneo por categoría (<code>PDF</code>, <code>Word</code>, <code>Excel</code>, <code>PPT</code>, <code>DWG</code>, <code>Links</code>) y conversión automática de miles de <code>KB</code> a <strong>MB reales</strong>.
-              </p>
-              <div class="real-shot-frame" data-lightbox="assets/real/real-recursos-zip.png">
-                <div class="real-shot-bar"><span>Captura real en SIGEUN · Mis Recursos</span><span>Clic para ampliar ↗</span></div>
-                <img src="assets/real/real-recursos-zip.png" alt="Captura real Mis Recursos con Comprimir ZIP, Drive >30MB y Buscador en MB" loading="lazy" />
-              </div>
-            </article>
+          <div class="module-tabs" role="tablist" aria-label="Filtrar herramientas por módulo">
+            <button type="button" role="tab" class="mod-tab active" data-mod-filter="all" aria-selected="true">
+              <svg class="micon micon-sm" aria-hidden="true"><use href="#ic-apps"/></svg>
+              <span>Todos los módulos</span>
+            </button>
+            <button type="button" role="tab" class="mod-tab" data-mod-filter="av" aria-selected="false">
+              <svg class="micon micon-sm" aria-hidden="true"><use href="#ic-school"/></svg>
+              <span>Aula Virtual</span>
+            </button>
+            <button type="button" role="tab" class="mod-tab" data-mod-filter="est" aria-selected="false">
+              <svg class="micon micon-sm" aria-hidden="true"><use href="#ic-campus"/></svg>
+              <span>Módulo Estudiante</span>
+            </button>
+          </div>
+        </div>
 
-            <!-- AV 2: REAL SCREENSHOT HERRAMIENTAS DE CONTENIDO -->
-            <article class="vcard vcard-highlight">
-              <div class="vcard-top">
-                <span class="ico-box purple"><svg class="micon micon-lg"><use href="#ic-book"/></svg></span>
-                <div class="vcard-head">
-                  <div class="vcard-badges"><span class="tag">Contenido de Curso</span></div>
-                  <h4>Todas las Semanas en 1 Clic + Filtro Instantáneo</h4>
+        <!-- AULA VIRTUAL -->
+        <div class="module-block" id="aula-virtual" data-mod-section="av">
+          <div class="module-bar">
+            <h3>Aula Virtual</h3>
+            <span>Entregas &gt;30 MB, semanas en 1 clic, radar de vencimientos y repositorio en MB</span>
+          </div>
+
+          <article class="spotlight-card">
+            <div class="spotlight-copy">
+              <div class="spotlight-meta">
+                <span class="chip chip-primary">Nuevo en v1.3</span>
+                <span class="chip">Subir Tarea &amp; Mis Recursos</span>
+              </div>
+              <h4>Salvavidas Anti-30 MB, Compresor ZIP y Drive Rápido</h4>
+              <p>
+                Integrado directo debajo de <strong>Subir Tarea</strong> y en <strong>Mis Recursos</strong>: optimiza imágenes internas de <code>.pptx</code> y <code>.docx</code>, divide archivos en partes menores a 28 MB o adjunta un enlace numerado de Google Drive (<code>Trabajo 01</code>, <code>02</code>...). Además convierte miles de KB a <strong>MB reales</strong> y añade buscador por tipo (<code>PDF</code>, <code>Word</code>, <code>Excel</code>, <code>PPT</code>, <code>DWG</code>).
+              </p>
+              <div class="metric-row">
+                <div class="metric-box">
+                  <small>Compresión local típica</small>
+                  <strong class="tabular">46.4 MB → 17.8 MB</strong>
+                </div>
+                <div class="metric-box">
+                  <small>Respaldo en la nube</small>
+                  <strong>Drive Rápido en 2 clics</strong>
                 </div>
               </div>
-              <p class="vcard-desc">
-                Despliega todas las semanas del curso en segundos o ciérralas dejando limpio el listado original, y filtra temas al instante por <strong>Tareas</strong>, <strong>Materiales</strong> o <strong>Vencidas</strong>.
-              </p>
-              <div class="real-shot-frame" data-lightbox="assets/real/real-contenido.png">
-                <div class="real-shot-bar"><span>Captura real en SIGEUN · Contenido del Curso</span><span>Clic para ampliar ↗</span></div>
+            </div>
+            <div class="spotlight-media">
+              <button
+                type="button"
+                class="shot-frame-btn"
+                data-lightbox="assets/real/real-recursos-zip.png"
+                data-lightbox-alt="Captura real en SIGEUN: Mis Recursos con Comprimir ZIP, Drive >30MB y Buscador en MB"
+              >
+                <img src="assets/real/real-recursos-zip.png" alt="Captura real Mis Recursos con Comprimir ZIP y Drive >30MB" loading="lazy" />
+              </button>
+              <div class="shot-frame-caption">
+                <span>Captura real en SIGEUN · Mis Recursos</span>
+                <span>Clic para ampliar ↗</span>
+              </div>
+            </div>
+          </article>
+
+          <div class="feature-grid-2">
+            <article class="fcard">
+              <div>
+                <div class="fcard-head">
+                  <span class="icon-tile"><svg class="micon" aria-hidden="true"><use href="#ic-book"/></svg></span>
+                  <h4>Todas las Semanas en 1 Clic + Filtro</h4>
+                </div>
+                <p>Despliega o contrae las 34 semanas del curso en segundos y filtra al instante por <strong>Tareas</strong>, <strong>Materiales</strong> o <strong>Vencidas</strong> sin recargar la página.</p>
+              </div>
+              <button
+                type="button"
+                class="shot-frame-btn"
+                data-lightbox="assets/real/real-contenido.png"
+                data-lightbox-alt="Captura real en SIGEUN: Contenido del Curso con expandir semanas y filtros"
+              >
                 <img src="assets/real/real-contenido.png" alt="Captura real Herramientas de Contenido SIGEUN+" loading="lazy" />
-              </div>
+              </button>
             </article>
 
-            <!-- AV 3: SALVAVIDAS EN "TU TRABAJO" (SUBIR TAREA & URL O LINK) -->
-            <article class="vcard">
-              <div class="vcard-top">
-                <span class="ico-box"><svg class="micon micon-lg"><use href="#ic-zip"/></svg></span>
-                <div class="vcard-head">
-                  <div class="vcard-badges">
-                    <span class="tag tag-new">Nuevo en v1.3</span>
-                    <span class="tag">Entrega de Tareas</span>
-                  </div>
-                  <h4>Salvavidas Anti-30 MB directo en "Tu Trabajo"</h4>
+            <article class="fcard">
+              <div>
+                <div class="fcard-head">
+                  <span class="icon-tile"><svg class="micon" aria-hidden="true"><use href="#ic-radar"/></svg></span>
+                  <h4>Radar Flotante, Promedios U1/U2 y Rescate</h4>
                 </div>
+                <p>Panel lateral con cuenta regresiva real ordenada por urgencia, medallas de pendientes en <strong>Mis Cursos</strong>, promedios por unidad (U1/U2) con simulador en tabla, salto directo desde el Calendario y rescate de tus archivos subidos.</p>
               </div>
-              <p class="vcard-desc">
-                Integrado debajo de <strong>Subir Tarea</strong> y dentro de <strong>Url o Link</strong>: optimiza imágenes internas de <code>.pptx</code> y <code>.docx</code>, divide en partes menores a 28 MB o adjunta un enlace numerado de Google Drive (<code>Trabajo 01</code>, <code>02</code>...) directo a la tarea.
-              </p>
-              <div class="ui-mock">
-                <div class="ui-mock-bar">
-                  <span>Tarjeta "Tu Trabajo"</span>
-                  <span class="ui-pill ui-pill-green"><svg class="micon micon-sm"><use href="#ic-check"/></svg> 46.4 MB → 17.8 MB (-62%)</span>
+              <div style="display:flex;flex-direction:column;gap:8px;">
+                <div class="mini-status-row">
+                  <span><strong>Entrega de Informe / Plano:</strong> Cuenta regresiva</span>
+                  <span class="due-tag tabular">Vence en 3h</span>
                 </div>
-                <div class="ui-btn-row">
-                  <span class="ui-fake-btn navy"><svg class="micon micon-sm"><use href="#ic-folder-open"/></svg> Subir Tarea</span>
-                  <span class="ui-fake-btn navy"><svg class="micon micon-sm"><use href="#ic-link"/></svg> Url o Link</span>
+                <div class="mini-status-row">
+                  <span><strong>Calificaciones:</strong> Prom. U1, U2 y simulador</span>
+                  <span class="chip chip-primary">Editable en vivo</span>
                 </div>
-                <div class="ui-btn-row" style="margin-bottom:0;">
-                  <span class="ui-fake-btn green"><svg class="micon micon-sm"><use href="#ic-zip"/></svg> Comprimir / ZIP</span>
-                  <span class="ui-fake-btn blue"><svg class="micon micon-sm"><use href="#ic-link"/></svg> Drive Rápido</span>
-                </div>
-              </div>
-            </article>
-
-            <!-- AV 4: RADAR DE TAREAS + MIS CURSOS -->
-            <article class="vcard">
-              <div class="vcard-top">
-                <span class="ico-box amber"><svg class="micon micon-lg"><use href="#ic-radar"/></svg></span>
-                <div class="vcard-head">
-                  <div class="vcard-badges"><span class="tag">Radar &amp; Mis Cursos</span></div>
-                  <h4>Radar Flotante de Entregas y Medallas por Curso</h4>
-                </div>
-              </div>
-              <p class="vcard-desc">
-                Panel lateral deslizable con cuenta regresiva real ordenada por urgencia, medallas de pendientes o <em>Al día</em> encima de cada tarjeta en <strong>Mis Cursos</strong> y exportación a Google Calendar (<code>.ics</code>).
-              </p>
-              <div class="ui-mock">
-                <div class="ui-list-row" style="border-left:3px solid #ef4444;">
-                  <div><strong>Topografía:</strong> Entrega de Plano DWG</div>
-                  <span class="ui-pill ui-pill-red">¡Vence en 3h!</span>
-                </div>
-                <div class="ui-list-row" style="border-left:3px solid #f59e0b;">
-                  <div><strong>Estática:</strong> Informe Laboratorio 04</div>
-                  <span class="ui-pill ui-pill-amber">Vence en 2d</span>
-                </div>
-                <div class="ui-list-row" style="border-left:3px solid #10b981;">
-                  <div><strong>Mis Cursos:</strong> Indicador automático</div>
-                  <span class="ui-pill ui-pill-green"><svg class="micon micon-sm"><use href="#ic-check"/></svg> Al día</span>
-                </div>
-              </div>
-            </article>
-
-            <!-- AV 5: CALIFICACIONES POR UNIDAD + SIMULADOR -->
-            <article class="vcard">
-              <div class="vcard-top">
-                <span class="ico-box"><svg class="micon micon-lg"><use href="#ic-trending"/></svg></span>
-                <div class="vcard-head">
-                  <div class="vcard-badges"><span class="tag">Calificaciones</span></div>
-                  <h4>Promedios por Unidad (U1 / U2) y Simulador en Tabla</h4>
-                </div>
-              </div>
-              <p class="vcard-desc">
-                Calcula tu promedio general, promedio de Unidad 1, Unidad 2 y actividades sin calificar (<code>-</code>), y convierte las celdas en editables para simular cuánto necesitas sacar.
-              </p>
-              <div class="ui-mock">
-                <div class="ui-mock-bar">
-                  <span><svg class="micon micon-sm"><use href="#ic-trending"/></svg> Resumen de Calificaciones</span>
-                  <span class="ui-pill ui-pill-blue"><svg class="micon micon-sm"><use href="#ic-calc"/></svg> Simulador en tabla</span>
-                </div>
-                <div class="ui-kpi-row" style="margin-bottom:0;">
-                  <div class="ui-kpi"><small>Prom. General</small><strong style="color:#10b981;">14.80</strong></div>
-                  <div class="ui-kpi"><small>Unidad 1</small><strong>14.40</strong></div>
-                  <div class="ui-kpi"><small>Unidad 2</small><strong>15.20</strong></div>
-                </div>
-              </div>
-            </article>
-
-            <!-- AV 6: CALENDARIO DIRECTO + LOCALIZADOR DE ARCHIVOS SUBIDOS -->
-            <article class="vcard">
-              <div class="vcard-top">
-                <span class="ico-box purple"><svg class="micon micon-lg"><use href="#ic-event"/></svg></span>
-                <div class="vcard-head">
-                  <div class="vcard-badges"><span class="tag">Calendario &amp; Descargas</span></div>
-                  <h4>Salto Directo en Calendario y Rescate de Archivos</h4>
-                </div>
-              </div>
-              <p class="vcard-desc">
-                Añade el botón <strong>Ir a la actividad</strong> dentro de los eventos del Calendario y el botón <strong>Buscar en Mis Recursos</strong> en tus tareas entregadas para descargar tus propios archivos subidos en 1 clic.
-              </p>
-              <div class="ui-mock">
-                <div class="ui-list-row">
-                  <span>Modal de Calendario SIGEUN</span>
-                  <span class="ui-pill ui-pill-blue"><svg class="micon micon-sm"><use href="#ic-link"/></svg> Ir a la actividad →</span>
-                </div>
-                <div class="ui-list-row">
-                  <span>Archivo entregado: <code>Informe_Final.pdf</code></span>
-                  <span class="ui-pill ui-pill-green"><svg class="micon micon-sm"><use href="#ic-folder-shared"/></svg> Buscar en Recursos</span>
+                <div class="mini-status-row">
+                  <span><strong>Calendario &amp; Recursos:</strong> Ir a actividad / Descargar</span>
+                  <span class="chip">1 clic</span>
                 </div>
               </div>
             </article>
           </div>
         </div>
 
-        <!-- ==================== MÓDULO ESTUDIANTE Y GENERAL (6 TARJETAS VISUALES) ==================== -->
-        <div id="mod-estudiante" data-mod-section="est">
-          <div class="module-group-header">
-            <span class="module-group-ico blue"><svg class="micon micon-lg"><use href="#ic-campus"/></svg></span>
-            <h3>En tu Módulo Estudiante y General</h3>
-            <span>PPA real, currícula inteligente, trámites en S/, horarios, menú nativo y modo oscuro</span>
+        <!-- MÓDULO ESTUDIANTE -->
+        <div class="module-block" id="mod-estudiante" data-mod-section="est">
+          <div class="module-bar">
+            <h3>Módulo Estudiante y General</h3>
+            <span>PPA real, Currícula Inteligente, Trámites en S/, Horario HD y Modo Oscuro</span>
           </div>
 
-          <div class="bento-grid">
-            <!-- EST 1: REAL SCREENSHOT HISTORIAL PPA -->
-            <article class="vcard vcard-highlight">
-              <div class="vcard-top">
-                <span class="ico-box"><svg class="micon micon-lg"><use href="#ic-chart"/></svg></span>
-                <div class="vcard-head">
-                  <div class="vcard-badges"><span class="tag">Historial Académico</span></div>
-                  <h4>Promedio Ponderado (PPA), Avance % y Ciclos</h4>
-                </div>
-              </div>
-              <p class="vcard-desc">
-                Calcula automáticamente tu PPA real ponderado por créditos, barra de avance de carrera, promedio de cada ciclo cursado y filtros instantáneos por cursos aprobados, en curso, pendientes o desaprobados.
-              </p>
-              <div class="real-shot-frame" data-lightbox="assets/real/real-historial-ppa.png">
-                <div class="real-shot-bar"><span>Captura real en SIGEUN · Historial Académico</span><span>Clic para ampliar ↗</span></div>
-                <img src="assets/real/real-historial-ppa.png" alt="Captura real Resumen de Historial Académico PPA SIGEUN+" loading="lazy" />
-              </div>
-            </article>
-
-            <!-- EST 2: REAL SCREENSHOT CURRICULA INTELIGENTE -->
-            <article class="vcard vcard-highlight">
-              <div class="vcard-top">
-                <span class="ico-box purple"><svg class="micon micon-lg"><use href="#ic-assignment"/></svg></span>
-                <div class="vcard-head">
-                  <div class="vcard-badges"><span class="tag">Plan de Estudios</span></div>
-                  <h4>Currícula Inteligente (Cursos Listos para Matricular)</h4>
-                </div>
-              </div>
-              <p class="vcard-desc">
-                Cruza tus asignaturas y créditos aprobados con tu plan curricular para mostrarte exactamente cuántos y cuáles cursos ya puedes matricular (<code>★ Puedes llevar</code>) y qué prerrequisitos te faltan.
-              </p>
-              <div class="real-shot-frame" data-lightbox="assets/real/real-curricula.png">
-                <div class="real-shot-bar"><span>Captura real en SIGEUN · Currícula Inteligente</span><span>Clic para ampliar ↗</span></div>
+          <article class="spotlight-card">
+            <div class="spotlight-media">
+              <button
+                type="button"
+                class="shot-frame-btn"
+                data-lightbox="assets/real/real-curricula.png"
+                data-lightbox-alt="Captura real en SIGEUN: Currícula Inteligente con cursos desbloqueados"
+              >
                 <img src="assets/real/real-curricula.png" alt="Captura real Currícula Inteligente SIGEUN+" loading="lazy" />
+              </button>
+              <div class="shot-frame-caption">
+                <span>Captura real en SIGEUN · Plan de Estudios</span>
+                <span>Clic para ampliar ↗</span>
               </div>
-            </article>
-
-            <!-- EST 3: REAL SCREENSHOT RESUMEN DE TRAMITES -->
-            <article class="vcard vcard-highlight">
-              <div class="vcard-top">
-                <span class="ico-box amber"><svg class="micon micon-lg"><use href="#ic-tramite"/></svg></span>
-                <div class="vcard-head">
-                  <div class="vcard-badges"><span class="tag">Mis Trámites &amp; Mérito</span></div>
-                  <h4>Resumen de Trámites con Semáforo y Monto Total (S/)</h4>
+            </div>
+            <div class="spotlight-copy">
+              <div class="spotlight-meta">
+                <span class="chip chip-secondary">Planificación Académica</span>
+                <span class="chip">Adaptado a tu malla</span>
+              </div>
+              <h4>Currícula Inteligente y Resumen de Trámites en S/</h4>
+              <p>
+                Cruza tus asignaturas y créditos aprobados con tu plan curricular para mostrarte exactamente qué cursos ya puedes matricular (<code>★ Puedes llevar</code>) y qué prerrequisitos faltan. Además, en <strong>Mis Trámites</strong> colorea estados tipo semáforo y suma tu inversión total acumulada en <code>S/</code>.
+              </p>
+              <div class="metric-row">
+                <div class="metric-box">
+                  <small>Matrícula sin errores</small>
+                  <strong>Cursos desbloqueados</strong>
+                </div>
+                <div class="metric-box">
+                  <small>Control en caja</small>
+                  <strong>Total en S/ + Semáforo</strong>
                 </div>
               </div>
-              <p class="vcard-desc">
-                Colorea tus trámites según su estado (listos, en proceso u observados), calcula tu inversión total acumulada en caja (<code>S/</code>), incluye buscador instantáneo y resalta tu pertenencia a Tercio/Quinto/Décimo.
-              </p>
-              <div class="real-shot-frame" data-lightbox="assets/real/real-tramites-panel.png">
-                <div class="real-shot-bar"><span>Captura real en SIGEUN · Servicio de Trámites</span><span>Clic para ampliar ↗</span></div>
+            </div>
+          </article>
+
+          <div class="feature-grid-3">
+            <article class="fcard">
+              <div>
+                <div class="fcard-head">
+                  <span class="icon-tile"><svg class="micon" aria-hidden="true"><use href="#ic-chart"/></svg></span>
+                  <h4>PPA Real y Avance %</h4>
+                </div>
+                <p>Calcula automáticamente tu Promedio Ponderado por créditos, barra de avance de carrera, promedio de cada ciclo y filtros instantáneos.</p>
+              </div>
+              <button
+                type="button"
+                class="shot-frame-btn"
+                data-lightbox="assets/real/real-historial-ppa.png"
+                data-lightbox-alt="Captura real en SIGEUN: Resumen de Historial Académico y PPA"
+              >
+                <img src="assets/real/real-historial-ppa.png" alt="Captura real Historial Académico PPA SIGEUN+" loading="lazy" />
+              </button>
+            </article>
+
+            <article class="fcard">
+              <div>
+                <div class="fcard-head">
+                  <span class="icon-tile"><svg class="micon" aria-hidden="true"><use href="#ic-calendar"/></svg></span>
+                  <h4>Horario HD (PNG / .ics)</h4>
+                </div>
+                <p>Arregla las columnas cortadas del horario original, destaca tu <strong>próxima clase de hoy</strong> y exporta en imagen PNG HD o Google Calendar (<code>.ics</code>).</p>
+              </div>
+              <button
+                type="button"
+                class="shot-frame-btn"
+                data-lightbox="assets/real/real-tramites-panel.png"
+                data-lightbox-alt="Captura real en SIGEUN: Resumen de Trámites y Panel de Mérito"
+              >
                 <img src="assets/real/real-tramites-panel.png" alt="Captura real Resumen de Trámites SIGEUN+" loading="lazy" />
-              </div>
+              </button>
             </article>
 
-            <!-- EST 4: REAL SCREENSHOT PANEL RAPIDO + POPUP v1.3 -->
-            <article class="vcard vcard-highlight">
-              <div class="vcard-top">
-                <span class="ico-box"><svg class="micon micon-lg"><use href="#ic-bolt"/></svg></span>
-                <div class="vcard-head">
-                  <div class="vcard-badges"><span class="tag">Inicio &amp; Menú v1.3</span></div>
-                  <h4>Panel Rápido de Inicio y Menú con Iconos Nativos</h4>
+            <article class="fcard">
+              <div>
+                <div class="fcard-head">
+                  <span class="icon-tile secondary"><svg class="micon" aria-hidden="true"><use href="#ic-moon"/></svg></span>
+                  <h4>Modo Oscuro, Panel Rápido y Sesiones</h4>
                 </div>
+                <p>Modo oscuro <code>Alt + D</code> en todo SIGEUN, reemplazo de <code>NaN</code> por <em>En curso</em>, barra Co-Curricular <code>3/3</code>, Panel Rápido al inicio y guía local de sesiones para PC compartida.</p>
               </div>
-              <p class="vcard-desc">
-                Tarjeta resumen apenas entras al Módulo Estudiante con tu PPA, avance y atajos directos (reparando imágenes rotas del portal), acompañada del nuevo menú emergente <code>v1.3</code> de 4 pestañas.
-              </p>
-              <div class="real-shot-frame" data-lightbox="assets/real/real-panel-rapido.png">
-                <div class="real-shot-bar"><span>Captura real en SIGEUN · Panel Rápido + Menú v1.3</span><span>Clic para ampliar ↗</span></div>
+              <button
+                type="button"
+                class="shot-frame-btn"
+                data-lightbox="assets/real/real-panel-rapido.png"
+                data-lightbox-alt="Captura real en SIGEUN: Panel Rápido de Inicio y Menú v1.3"
+              >
                 <img src="assets/real/real-panel-rapido.png" alt="Captura real Panel Rápido SIGEUN+" loading="lazy" />
-              </div>
-            </article>
-
-            <!-- EST 5: MI HORARIO PNG + GOOGLE CALENDAR -->
-            <article class="vcard">
-              <div class="vcard-top">
-                <span class="ico-box"><svg class="micon micon-lg"><use href="#ic-calendar"/></svg></span>
-                <div class="vcard-head">
-                  <div class="vcard-badges"><span class="tag">Mi Horario</span></div>
-                  <h4>Horario sin Recortes + Imagen PNG y Google Calendar</h4>
-                </div>
-              </div>
-              <p class="vcard-desc">
-                Arregla las columnas cortadas del horario original, muestra tu <strong>próxima clase de hoy</strong> y descarga tu horario en una imagen PNG de alta definición por colores o como calendario <code>.ics</code>.
-              </p>
-              <div class="ui-mock">
-                <div class="ui-mock-bar">
-                  <span class="ui-pill ui-pill-green">Hoy 08:00–10:00 · Mecánica de Fluidos</span>
-                  <div style="display:flex;gap:4px;">
-                    <span class="ui-pill ui-pill-blue"><svg class="micon micon-sm"><use href="#ic-event"/></svg> .ics</span>
-                    <span class="ui-pill ui-pill-green"><svg class="micon micon-sm"><use href="#ic-image"/></svg> PNG</span>
-                  </div>
-                </div>
-                <div class="ui-sched-grid">
-                  <div class="ui-sched-cell head">Hora</div>
-                  <div class="ui-sched-cell head">Lunes</div>
-                  <div class="ui-sched-cell head">Martes</div>
-                  <div class="ui-sched-cell head">Miércoles</div>
-                  <div class="ui-sched-cell">08 - 10</div>
-                  <div class="ui-sched-cell c1">Mec. Fluidos</div>
-                  <div class="ui-sched-cell">—</div>
-                  <div class="ui-sched-cell c2">Topografía</div>
-                  <div class="ui-sched-cell">10 - 12</div>
-                  <div class="ui-sched-cell c3">Cálculo III</div>
-                  <div class="ui-sched-cell c1">Mec. Fluidos</div>
-                  <div class="ui-sched-cell c3">Cálculo III</div>
-                </div>
-              </div>
-            </article>
-
-            <!-- EST 6: MODO OSCURO + BOLETA + CO-CURRICULAR + GUIA DE SESIONES -->
-            <article class="vcard">
-              <div class="vcard-top">
-                <span class="ico-box purple"><svg class="micon micon-lg"><use href="#ic-moon"/></svg></span>
-                <div class="vcard-head">
-                  <div class="vcard-badges"><span class="tag">Visual, Boleta, CCU &amp; Login</span></div>
-                  <h4>Modo Oscuro (Alt+D), Boleta, CCU 3/3 y Guía de Sesiones</h4>
-                </div>
-              </div>
-              <p class="vcard-desc">
-                Modo oscuro de alto contraste en todo SIGEUN, simulador en Boleta de Notas (cambiando <code>NaN</code> por <em>En curso</em>), barra <code>3/3</code> en Co-Curricular, ocultamiento del WhatsApp flotante y guía de sesiones por nombre para PC compartida.
-              </p>
-              <div class="ui-mock">
-                <div style="display:flex;gap:5px;flex-wrap:wrap;margin-bottom:8px;">
-                  <span class="ui-pill ui-pill-blue"><svg class="micon micon-sm"><use href="#ic-moon"/></svg> Alt + D</span>
-                  <span class="ui-pill ui-pill-green"><svg class="micon micon-sm"><use href="#ic-mood"/></svg> Co-Curricular 3/3 (100%)</span>
-                  <span class="ui-pill ui-pill-amber">NaN → En curso</span>
-                </div>
-                <div class="ui-list-row">
-                  <span style="display:inline-flex;align-items:center;gap:7px;">
-                    <span style="width:20px;height:20px;border-radius:50%;background:#2563eb;color:#fff;font-weight:800;font-size:10.5px;display:inline-flex;align-items:center;justify-content:center;">M</span>
-                    <strong>Mi Sesión Principal</strong> <small style="color:#94a3b8;">(0 contraseñas guardadas)</small>
-                  </span>
-                  <span class="ui-pill ui-pill-blue"><svg class="micon micon-sm"><use href="#ic-person"/></svg> Orden Chrome</span>
-                </div>
-              </div>
+              </button>
             </article>
           </div>
         </div>
@@ -454,30 +525,37 @@
     </section>
 
     <!-- ================= INTERACTIVE LIVE PLAYGROUND ================= -->
-    <section class="section" id="demo-vivo" style="padding-top:16px;">
+    <section class="section" id="demo-vivo">
       <div class="container">
-        <div class="section-eyebrow">
-          <span class="eyebrow-pill purple"><svg class="micon micon-sm"><use href="#ic-calc"/></svg> Interactivo · Pruébalo ahora mismo</span>
+        <div class="section-header">
+          <div>
+            <h2 class="section-title">Siente la diferencia antes de instalar</h2>
+            <p class="section-sub">Alterna el Modo Oscuro <code>Alt + D</code> o modifica las notas del simulador en vivo tal como funciona dentro de tu portal.</p>
+          </div>
         </div>
-        <h2 class="section-title">Siente la diferencia antes de instalar</h2>
-        <p class="section-sub">Haz clic en el interruptor <strong>Alt + D</strong> o cambia las notas del simulador en vivo tal como funciona dentro de SIGEUN.</p>
 
         <div class="playground-grid">
-          <!-- PLAYGROUND 1: DARK MODE ALT+D + NaN FIX -->
+          <!-- PLAYGROUND 1: DARK MODE ALT+D -->
           <div class="play-card">
-            <div class="play-header">
-              <h3><svg class="micon"><use href="#ic-moon"/></svg> Modo Oscuro Universal (Alt + D)</h3>
-              <button type="button" class="btn btn-primary btn-sm" id="demo-toggle-dark">
-                Ver SIGEUN sin extensión (Claro)
-              </button>
+            <div>
+              <div class="play-header">
+                <h3>
+                  <svg class="micon" aria-hidden="true"><use href="#ic-moon"/></svg>
+                  <span>Modo Oscuro Universal (Alt + D)</span>
+                </h3>
+                <button type="button" class="btn btn-primary btn-xs" id="demo-toggle-dark">
+                  Ver SIGEUN sin extensión (Claro)
+                </button>
+              </div>
+              <p class="play-desc" style="margin-top:10px;">
+                Corrige textos blancos ilegibles al pasar el cursor, fondos deslumbrantes y reemplaza el error <code>NaN</code> por <strong>En curso</strong>.
+              </p>
             </div>
-            <p style="font-size:13px;color:var(--muted);margin-bottom:12px;">
-              Corrige textos blancos ilegibles al pasar el cursor, fondos brillantes en fichas/editores y reemplaza el error <code>NaN</code> por <strong>En curso</strong>.
-            </p>
+
             <div class="theme-demo-box is-dark" id="demo-theme-box">
-              <div style="display:flex;justify-content:space-between;align-items:center;font-size:12px;font-weight:800;">
-                <span id="demo-theme-label">Vista con SIGEUN+ Modo Oscuro Activado</span>
-                <span class="ui-pill ui-pill-green" id="demo-theme-pill">Alto Contraste</span>
+              <div class="theme-demo-head">
+                <span id="demo-theme-label">SIGEUN+ Modo Oscuro Activado</span>
+                <span class="chip chip-primary" id="demo-theme-pill">Alto Contraste</span>
               </div>
               <table class="theme-demo-table">
                 <thead>
@@ -489,58 +567,65 @@
                 </thead>
                 <tbody>
                   <tr>
-                    <td>Resistencia de Materiales I</td>
-                    <td>4</td>
-                    <td><strong>15</strong></td>
+                    <td>Metodología de la Investigación</td>
+                    <td class="tabular">4</td>
+                    <td class="tabular"><strong>15</strong></td>
                   </tr>
-                  <tr class="bad-hover-row">
-                    <td>Mecánica de Fluidos (Fila con cursor)</td>
-                    <td>4</td>
-                    <td><strong>14</strong></td>
+                  <tr class="hover-row">
+                    <td>Estadística Aplicada (Fila con cursor)</td>
+                    <td class="tabular">4</td>
+                    <td class="tabular"><strong>14</strong></td>
                   </tr>
                   <tr>
-                    <td>Análisis Estructural I</td>
-                    <td>4</td>
-                    <td><strong id="demo-nan-cell" style="color:#38bdf8;">En curso</strong></td>
+                    <td>Proyecto de Carrera I</td>
+                    <td class="tabular">4</td>
+                    <td><strong id="demo-nan-cell" style="color:var(--primary);">En curso</strong></td>
                   </tr>
                 </tbody>
               </table>
             </div>
           </div>
 
-          <!-- PLAYGROUND 2: LIVE WEIGHTED GRADE SIMULATOR -->
+          <!-- PLAYGROUND 2: LIVE GRADE SIMULATOR -->
           <div class="play-card">
-            <div class="play-header">
-              <h3><svg class="micon"><use href="#ic-calc"/></svg> Simulador de Promedio en Vivo</h3>
-              <div style="display:flex;gap:6px;">
-                <button type="button" class="btn btn-sm" id="demo-fill-11">Todo 11</button>
-                <button type="button" class="btn btn-sm" id="demo-fill-15">Todo 15</button>
+            <div>
+              <div class="play-header">
+                <h3>
+                  <svg class="micon" aria-hidden="true"><use href="#ic-calc"/></svg>
+                  <span>Simulador de Promedio en Vivo</span>
+                </h3>
+                <div style="display:flex;gap:6px;">
+                  <button type="button" class="btn btn-xs" id="demo-fill-11">Todo 11</button>
+                  <button type="button" class="btn btn-xs" id="demo-fill-15">Todo 15</button>
+                </div>
               </div>
+              <p class="play-desc" style="margin-top:10px;">
+                Cambia cualquier nota (0 a 20) para calcular al instante tu promedio ponderado semestral y detectar cursos en riesgo:
+              </p>
             </div>
-            <p style="font-size:13px;color:var(--muted);margin-bottom:12px;">
-              Cambia cualquier nota (0 a 20) para calcular al instante tu promedio ponderado semestral y detectar cursos en riesgo:
-            </p>
 
-            <div class="sim-row">
-              <span>Cálculo Diferencial e Integral <small style="color:#94a3b8;">(4 créd.)</small></span>
-              <input type="number" class="sim-inp" min="0" max="20" step="0.5" data-cred="4" value="15" aria-label="Nota Cálculo" />
-            </div>
-            <div class="sim-row">
-              <span>Física General II <small style="color:#94a3b8;">(4 créd.)</small></span>
-              <input type="number" class="sim-inp" min="0" max="20" step="0.5" data-cred="4" value="13" aria-label="Nota Física" />
-            </div>
-            <div class="sim-row">
-              <span>Topografía Aplicada <small style="color:#94a3b8;">(3 créd.)</small></span>
-              <input type="number" class="sim-inp" min="0" max="20" step="0.5" data-cred="3" value="16" aria-label="Nota Topografía" />
-            </div>
-            <div class="sim-row">
-              <span>Estadística para Ingeniería <small style="color:#94a3b8;">(3 créd.)</small></span>
-              <input type="number" class="sim-inp" min="0" max="20" step="0.5" data-cred="3" value="14" aria-label="Nota Estadística" />
+            <div class="sim-list">
+              <div class="sim-row">
+                <span>Curso de Especialidad I <small>(4 créd.)</small></span>
+                <input type="number" class="sim-inp tabular" min="0" max="20" step="0.5" data-cred="4" value="15" aria-label="Nota Curso de Especialidad I" />
+              </div>
+              <div class="sim-row">
+                <span>Matemática / Estadística <small>(4 créd.)</small></span>
+                <input type="number" class="sim-inp tabular" min="0" max="20" step="0.5" data-cred="4" value="13" aria-label="Nota Matemática o Estadística" />
+              </div>
+              <div class="sim-row">
+                <span>Taller o Laboratorio <small>(3 créd.)</small></span>
+                <input type="number" class="sim-inp tabular" min="0" max="20" step="0.5" data-cred="3" value="16" aria-label="Nota Taller o Laboratorio" />
+              </div>
+              <div class="sim-row">
+                <span>Gestión y Redacción Académica <small>(3 créd.)</small></span>
+                <input type="number" class="sim-inp tabular" min="0" max="20" step="0.5" data-cred="3" value="14" aria-label="Nota Gestión y Redacción" />
+              </div>
             </div>
 
             <div class="sim-result-bar">
-              <span style="font-size:13px;font-weight:700;">Promedio Ponderado Simulado:</span>
-              <strong id="demo-sim-out" style="font-size:17px;color:#10b981;">14.43 · Todo aprobado</strong>
+              <span>Promedio Ponderado Simulado:</span>
+              <strong id="demo-sim-out" class="tabular">14.43 · Todo aprobado</strong>
             </div>
           </div>
         </div>
@@ -548,25 +633,28 @@
     </section>
 
     <!-- ================= 3-STEP INSTALL ================= -->
-    <section class="section" style="padding-top:20px;padding-bottom:24px;">
+    <section class="section">
       <div class="container">
-        <h2 class="section-title">Listo en 10 segundos</h2>
-        <p class="section-sub">Sin configuraciones complicadas ni registros externos.</p>
+        <div class="section-header-center">
+          <h2 class="section-title">Listo en 10 segundos</h2>
+          <p class="section-sub">Sin configuraciones complicadas, sin elegir carrera manualmente ni registros externos.</p>
+        </div>
+
         <div class="steps-grid">
           <div class="step-card">
-            <div class="step-num">1</div>
+            <span class="step-badge">1</span>
             <h4>Abre Chrome Web Store</h4>
-            <p>Ingresa al enlace oficial verificado por Google en Chrome, Brave, Edge u Opera.</p>
+            <p>Ingresa al enlace oficial verificado por Google desde Chrome, Brave, Microsoft Edge u Opera.</p>
           </div>
           <div class="step-card">
-            <div class="step-num">2</div>
+            <span class="step-badge">2</span>
             <h4>Haz clic en "Añadir a Chrome"</h4>
-            <p>Se instala al instante y recibe todas las futuras mejoras automáticamente.</p>
+            <p>Se instala al instante y recibe todas las futuras actualizaciones automáticamente.</p>
           </div>
           <div class="step-card">
-            <div class="step-num">3</div>
+            <span class="step-badge">3</span>
             <h4>Entra a tu SIGEUN</h4>
-            <p>Tus paneles de PPA, Radar, Trámites, Modo Oscuro y Salvavidas 30 MB aparecerán listos para usar.</p>
+            <p>Tus paneles de PPA, Currícula, Radar, Trámites, Modo Oscuro y Salvavidas 30 MB aparecerán listos.</p>
           </div>
         </div>
       </div>
@@ -575,58 +663,57 @@
     <!-- ================= PLANES ================= -->
     <section class="section" id="planes">
       <div class="container">
-        <div class="section-eyebrow">
-          <span class="eyebrow-pill teal"><svg class="micon micon-sm"><use href="#ic-redeem"/></svg> Cortesía abierta de lanzamiento</span>
+        <div class="section-header-center">
+          <h2 class="section-title">Planes pensados para estudiantes</h2>
+          <p class="section-sub">
+            Hoy tienes el <strong>100% del Pase PRO activado GRATIS hasta el 21 de mayo de 2027</strong>. Luego podrás activar tu Pase PRO permanente o continuar con el Plan Gratuito para siempre.
+          </p>
         </div>
-        <h2 class="section-title">Planes pensados para estudiantes</h2>
-        <p class="section-sub">
-          Hoy tienes el <strong>100% del Pase PRO activado GRATIS hasta el 21 de mayo de 2027</strong>. Luego podrás activar tu Pase PRO permanente o continuar con el Plan Gratuito para siempre.
-        </p>
 
         <div class="pricing-grid">
           <div class="price-card">
-            <div><span class="tag">Gratis siempre</span></div>
-            <h3 style="margin-top:8px;">Plan Gratuito</h3>
-            <div class="price">S/ 0 <span>para siempre</span></div>
+            <div><span class="chip">Gratis siempre</span></div>
+            <h3>Plan Gratuito</h3>
+            <div class="price-amount tabular">S/ 0 <span>para siempre</span></div>
             <ul class="feature-list">
-              <li><svg class="micon micon-sm"><use href="#ic-check"/></svg> <span>Modo Oscuro universal (Alt + D)</span></li>
-              <li><svg class="micon micon-sm"><use href="#ic-check"/></svg> <span>Menú de accesos directos con iconos nativos</span></li>
-              <li><svg class="micon micon-sm"><use href="#ic-check"/></svg> <span>Guía local de sesiones para PC compartida</span></li>
-              <li><svg class="micon micon-sm"><use href="#ic-check"/></svg> <span>Corrección de <code>NaN</code> y tamaños reales en MB</span></li>
+              <li><svg class="micon micon-sm" aria-hidden="true"><use href="#ic-check"/></svg> <span>Modo Oscuro universal (Alt + D)</span></li>
+              <li><svg class="micon micon-sm" aria-hidden="true"><use href="#ic-check"/></svg> <span>Menú de accesos directos con iconos nativos</span></li>
+              <li><svg class="micon micon-sm" aria-hidden="true"><use href="#ic-check"/></svg> <span>Guía local de sesiones para PC compartida</span></li>
+              <li><svg class="micon micon-sm" aria-hidden="true"><use href="#ic-check"/></svg> <span>Corrección de <code>NaN</code> y pesos reales en MB</span></li>
             </ul>
             <a class="btn" href="https://chromewebstore.google.com/detail/dnodagdmddpmgihldccjgeapmhehnfec" target="_blank" rel="noopener noreferrer">Instalar Gratis</a>
           </div>
 
           <div class="price-card featured">
-            <div><span class="tag tag-new">Gratis hasta el 21 de Mayo</span></div>
-            <h3 style="margin-top:8px;">Pase PRO Individual</h3>
-            <div class="price">S/ 15 <span>pago único (desde mayo)</span></div>
+            <div><span class="chip chip-primary">Gratis hasta el 21 de Mayo</span></div>
+            <h3>Pase PRO Individual</h3>
+            <div class="price-amount tabular">S/ 15 <span>pago único (desde mayo)</span></div>
             <ul class="feature-list">
-              <li><svg class="micon micon-sm"><use href="#ic-check"/></svg> <span><strong>Todo lo del Plan Gratuito</strong></span></li>
-              <li><svg class="micon micon-sm"><use href="#ic-check"/></svg> <span>Salvavidas Anti-30 MB (PPTX/DOCX/ZIP + Drive)</span></li>
-              <li><svg class="micon micon-sm"><use href="#ic-check"/></svg> <span>Historial con PPA real y Currícula Inteligente</span></li>
-              <li><svg class="micon micon-sm"><use href="#ic-check"/></svg> <span>Radar de Tareas, Trámites y Simulador en vivo</span></li>
-              <li><svg class="micon micon-sm"><use href="#ic-check"/></svg> <span>Horario en Imagen PNG y Google Calendar (.ics)</span></li>
-              <li><svg class="micon micon-sm"><use href="#ic-check"/></svg> <span>Licencia vinculada a tu DNI + actualizaciones</span></li>
+              <li><svg class="micon micon-sm" aria-hidden="true"><use href="#ic-check"/></svg> <span><strong>Todo lo del Plan Gratuito</strong></span></li>
+              <li><svg class="micon micon-sm" aria-hidden="true"><use href="#ic-check"/></svg> <span>Salvavidas Anti-30 MB (PPTX/DOCX/ZIP + Drive)</span></li>
+              <li><svg class="micon micon-sm" aria-hidden="true"><use href="#ic-check"/></svg> <span>Historial con PPA real y Currícula Inteligente</span></li>
+              <li><svg class="micon micon-sm" aria-hidden="true"><use href="#ic-check"/></svg> <span>Radar de Tareas, Trámites y Simulador en vivo</span></li>
+              <li><svg class="micon micon-sm" aria-hidden="true"><use href="#ic-check"/></svg> <span>Horario en Imagen PNG y Google Calendar (.ics)</span></li>
+              <li><svg class="micon micon-sm" aria-hidden="true"><use href="#ic-check"/></svg> <span>Licencia vinculada a tu DNI + actualizaciones</span></li>
             </ul>
             <a class="btn btn-primary" href="https://chromewebstore.google.com/detail/dnodagdmddpmgihldccjgeapmhehnfec" target="_blank" rel="noopener noreferrer">
-              <svg class="micon micon-sm"><use href="#ic-bolt"/></svg>
+              <svg class="micon micon-sm" aria-hidden="true"><use href="#ic-bolt"/></svg>
               <span>Disfrutar PRO Gratis Ahora</span>
             </a>
           </div>
 
           <div class="price-card">
-            <div><span class="tag" style="background:rgba(167,139,250,0.18);color:#c4b5fd;">Ahorra 33% en grupo</span></div>
-            <h3 style="margin-top:8px;">Combo 3 Amigos</h3>
-            <div class="price">S/ 30 <span>3 licencias (S/ 10 c/u)</span></div>
+            <div><span class="chip chip-secondary">Ahorra 33% en grupo</span></div>
+            <h3>Combo 3 Amigos</h3>
+            <div class="price-amount tabular">S/ 30 <span>3 licencias (S/ 10 c/u)</span></div>
             <ul class="feature-list">
-              <li><svg class="micon micon-sm"><use href="#ic-check"/></svg> <span>3 claves criptográficas PRO independientes</span></li>
-              <li><svg class="micon micon-sm"><use href="#ic-check"/></svg> <span>Cada amigo activa la suya con su propio DNI</span></li>
-              <li><svg class="micon micon-sm"><use href="#ic-check"/></svg> <span>Activación inmediata por Yape / Plin</span></li>
-              <li><svg class="micon micon-sm"><use href="#ic-check"/></svg> <span>Soporte directo prioritario de BAXTOR</span></li>
+              <li><svg class="micon micon-sm" aria-hidden="true"><use href="#ic-check"/></svg> <span>3 claves criptográficas PRO independientes</span></li>
+              <li><svg class="micon micon-sm" aria-hidden="true"><use href="#ic-check"/></svg> <span>Cada amigo activa la suya con su propio DNI (de cualquier carrera)</span></li>
+              <li><svg class="micon micon-sm" aria-hidden="true"><use href="#ic-check"/></svg> <span>Activación inmediata por Yape / Plin</span></li>
+              <li><svg class="micon micon-sm" aria-hidden="true"><use href="#ic-check"/></svg> <span>Soporte directo prioritario de BAXTOR</span></li>
             </ul>
             <a class="btn" href="mailto:choque2105@gmail.com?subject=Reserva%20Combo%203%20Amigos%20SIGEUN%2B%20PRO">
-              <svg class="micon micon-sm"><use href="#ic-key"/></svg>
+              <svg class="micon micon-sm" aria-hidden="true"><use href="#ic-key"/></svg>
               <span>Consultar Combo</span>
             </a>
           </div>
@@ -635,13 +722,21 @@
     </section>
 
     <!-- ================= FAQ ================= -->
-    <section class="section" id="faq" style="padding-top:16px;">
+    <section class="section" id="faq">
       <div class="container">
-        <h2 class="section-title">Preguntas Frecuentes</h2>
-        <p class="section-sub">Transparencia total sobre seguridad, privacidad y funcionamiento.</p>
+        <div class="section-header-center">
+          <h2 class="section-title">Preguntas Frecuentes</h2>
+          <p class="section-sub">Transparencia total sobre compatibilidad entre carreras, seguridad y privacidad.</p>
+        </div>
 
         <div class="faq-list">
           <details class="faq-item" open>
+            <summary>¿Funciona si soy de otra carrera que no sea Ingeniería?</summary>
+            <p>
+              Sí, al 100%. SIGEUN+ funciona para <strong>cualquier estudiante que utilice la plataforma SIGEUN</strong> (Ingenierías, Gestión, Contabilidad, Administración, Derecho, Salud, Educación, Biología, Pesquería y demás escuelas). Todas las herramientas leen automáticamente tu propia estructura de cursos, créditos, notas y plan curricular dentro de tu navegador.
+            </p>
+          </details>
+          <details class="faq-item">
             <summary>¿Es seguro usar SIGEUN+? ¿Tiene acceso a mi contraseña o a mis notas?</summary>
             <p>
               Es 100% seguro y revisado en Chrome Web Store. SIGEUN+ funciona únicamente dentro de tu propio navegador (<code>chrome.storage.local</code>) y <strong>jamás lee, guarda ni envía tu contraseña ni tus datos académicos</strong> a ningún servidor externo. Tus contraseñas siguen manejadas exclusivamente por el Gestor de Contraseñas oficial de Google Chrome.
@@ -670,18 +765,29 @@
     </section>
   </main>
 
-  <!-- LIGHTBOX FOR SCREENSHOTS -->
-  <div class="lightbox" id="lightbox" role="dialog" aria-label="Vista ampliada">
-    <img src="" alt="Captura ampliada SIGEUN+" id="lightbox-img" />
+  <!-- ACCESSIBLE LIGHTBOX MODAL -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightbox-caption" hidden>
+    <div class="lightbox-dialog">
+      <div class="lightbox-bar">
+        <span class="lightbox-caption" id="lightbox-caption">Captura real SIGEUN+</span>
+        <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Cerrar vista ampliada">
+          <svg class="micon micon-sm" aria-hidden="true"><use href="#ic-close"/></svg>
+          <span>Cerrar</span>
+        </button>
+      </div>
+      <div class="lightbox-body">
+        <img src="" alt="Captura ampliada SIGEUN+" id="lightbox-img" />
+      </div>
+    </div>
   </div>
 
   <footer class="footer">
     <div class="container">
       <div class="footer-links">
-        <a href="index.html">Inicio</a>
-        <a href="#funciones">Todo lo que incluye</a>
-        <a href="#aula-virtual">Aula Virtual</a>
-        <a href="#mod-estudiante">Módulo Estudiante</a>
+        <a href="#top">Inicio</a>
+        <a href="#todas-las-carreras">Todas las carreras</a>
+        <a href="#funciones">Funciones</a>
+        <a href="#demo-vivo">Demo en Vivo</a>
         <a href="#planes">Planes</a>
         <a href="privacidad.html">Política de Privacidad</a>
         <a href="https://chromewebstore.google.com/detail/dnodagdmddpmgihldccjgeapmhehnfec" target="_blank" rel="noopener noreferrer">Chrome Web Store</a>
@@ -696,37 +802,78 @@
 
   <script>
     (function () {
-      // 1. Lightbox zoom on gallery & real screenshot cards
-      const lb = document.getElementById('lightbox');
-      const lbImg = document.getElementById('lightbox-img');
-      document.querySelectorAll('[data-lightbox]').forEach((card) => {
-        card.addEventListener('click', () => {
-          lbImg.src = card.getAttribute('data-lightbox');
-          lb.classList.add('open');
+      // 1. Mobile Navigation Drawer
+      const menuBtn = document.getElementById('mobile-menu-btn');
+      const mobileMenu = document.getElementById('mobile-menu');
+      if (menuBtn && mobileMenu) {
+        menuBtn.addEventListener('click', () => {
+          const isOpen = !mobileMenu.hidden;
+          mobileMenu.hidden = isOpen;
+          menuBtn.setAttribute('aria-expanded', isOpen ? 'false' : 'true');
         });
-      });
-      if (lb) {
-        lb.addEventListener('click', () => lb.classList.remove('open'));
-        document.addEventListener('keydown', (e) => {
-          if (e.key === 'Escape') lb.classList.remove('open');
+        mobileMenu.querySelectorAll('a').forEach((link) => {
+          link.addEventListener('click', () => {
+            mobileMenu.hidden = true;
+            menuBtn.setAttribute('aria-expanded', 'false');
+          });
         });
       }
 
-      // 2. Module Filter Tabs (Ver Todo / Aula Virtual / Módulo Estudiante)
+      // 2. Accessible Lightbox Zoom with Focus Return
+      const lb = document.getElementById('lightbox');
+      const lbImg = document.getElementById('lightbox-img');
+      const lbCap = document.getElementById('lightbox-caption');
+      const lbClose = document.getElementById('lightbox-close');
+      let lastTrigger = null;
+
+      const closeLightbox = () => {
+        if (!lb || lb.hidden) return;
+        lb.hidden = true;
+        if (lastTrigger && typeof lastTrigger.focus === 'function') {
+          lastTrigger.focus();
+        }
+      };
+
+      document.querySelectorAll('[data-lightbox]').forEach((trigger) => {
+        trigger.addEventListener('click', () => {
+          lastTrigger = trigger;
+          lbImg.src = trigger.getAttribute('data-lightbox') || '';
+          const alt = trigger.getAttribute('data-lightbox-alt') || 'Captura real SIGEUN+';
+          lbImg.alt = alt;
+          if (lbCap) lbCap.textContent = alt;
+          lb.hidden = false;
+          if (lbClose) lbClose.focus();
+        });
+      });
+
+      if (lbClose) lbClose.addEventListener('click', closeLightbox);
+      if (lb) {
+        lb.addEventListener('click', (e) => {
+          if (e.target === lb) closeLightbox();
+        });
+      }
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') closeLightbox();
+      });
+
+      // 3. Module Filter Tabs (Todos / Aula Virtual / Módulo Estudiante)
       const modTabs = document.querySelectorAll('[data-mod-filter]');
       const modSections = document.querySelectorAll('[data-mod-section]');
       modTabs.forEach((btn) => {
         btn.addEventListener('click', () => {
-          modTabs.forEach((b) => b.classList.remove('active'));
-          btn.classList.add('active');
+          modTabs.forEach((b) => {
+            const active = b === btn;
+            b.classList.toggle('active', active);
+            b.setAttribute('aria-selected', active ? 'true' : 'false');
+          });
           const f = btn.getAttribute('data-mod-filter');
           modSections.forEach((sec) => {
-            sec.style.display = f === 'all' || sec.getAttribute('data-mod-section') === f ? 'block' : 'none';
+            sec.hidden = f !== 'all' && sec.getAttribute('data-mod-section') !== f;
           });
         });
       });
 
-      // 3. Interactive Dark Mode Alt+D Preview
+      // 4. Interactive Dark Mode Alt+D Preview
       const darkBtn = document.getElementById('demo-toggle-dark');
       const themeBox = document.getElementById('demo-theme-box');
       const themeLbl = document.getElementById('demo-theme-label');
@@ -739,15 +886,15 @@
           themeBox.classList.toggle('is-dark', isDark);
           themeBox.classList.toggle('is-light', !isDark);
           darkBtn.textContent = isDark ? 'Ver SIGEUN sin extensión (Claro)' : 'Activar SIGEUN+ Modo Oscuro (Alt + D)';
-          themeLbl.textContent = isDark ? 'Vista con SIGEUN+ Modo Oscuro Activado' : 'Vista original sin SIGEUN+ (Deslumbrante / NaN)';
+          themeLbl.textContent = isDark ? 'SIGEUN+ Modo Oscuro Activado' : 'Vista original sin SIGEUN+ (Claro / NaN)';
           themePill.textContent = isDark ? 'Alto Contraste' : 'Sin optimizar';
-          themePill.className = isDark ? 'ui-pill ui-pill-green' : 'ui-pill ui-pill-red';
+          themePill.className = isDark ? 'chip chip-primary' : 'chip chip-tertiary';
           nanCell.textContent = isDark ? 'En curso' : 'NaN';
-          nanCell.style.color = isDark ? '#38bdf8' : '#dc2626';
+          nanCell.style.color = isDark ? 'var(--primary)' : 'var(--light-error)';
         });
       }
 
-      // 4. Interactive Live Grade Simulator
+      // 5. Interactive Live Grade Simulator
       const simInputs = Array.from(document.querySelectorAll('.sim-inp'));
       const simOut = document.getElementById('demo-sim-out');
       const recalcSim = () => {
@@ -758,7 +905,7 @@
           const v = parseFloat(inp.value);
           const cr = parseFloat(inp.getAttribute('data-cred')) || 0;
           if (isFinite(v) && v >= 0 && v <= 20) {
-            inp.style.borderColor = v >= 10.5 ? '#10b981' : '#ef4444';
+            inp.style.borderColor = v >= 10.5 ? 'var(--primary)' : 'var(--error)';
             wSum += v * cr;
             cSum += cr;
             if (v < 10.5) risk++;
@@ -768,10 +915,10 @@
           const avg = (wSum / cSum).toFixed(2);
           if (risk > 0) {
             simOut.textContent = avg + ' · ' + risk + (risk === 1 ? ' curso en riesgo' : ' cursos en riesgo');
-            simOut.style.color = avg >= 10.5 ? '#f59e0b' : '#ef4444';
+            simOut.style.color = avg >= 10.5 ? 'var(--tertiary)' : 'var(--error)';
           } else {
             simOut.textContent = avg + ' · Todo aprobado';
-            simOut.style.color = '#10b981';
+            simOut.style.color = 'var(--primary)';
           }
         }
       };
