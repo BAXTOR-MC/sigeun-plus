@@ -37,6 +37,12 @@
     <symbol id="ic-lock" viewBox="0 0 24 24"><path d="M18 8h-1V6c0-2.76-2.24-5-5-5S7 3.24 7 6v2H6c-1.1 0-2 .9-2 2v10c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V10c0-1.1-.9-2-2-2zm-6 9c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2zm3.1-9H8.9V6c0-1.71 1.39-3.1 3.1-3.1 1.71 0 3.1 1.39 3.1 3.1v2z"/></symbol>
     <symbol id="ic-key" viewBox="0 0 24 24"><path d="M12.65 10C11.83 7.67 9.61 6 7 6c-3.31 0-6 2.69-6 6s2.69 6 6 6c2.61 0 4.83-1.67 5.65-4H17v4h4v-4h2v-4H12.65zM7 14c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2z"/></symbol>
     <symbol id="ic-image" viewBox="0 0 24 24"><path d="M21 19V5c0-1.1-.9-2-2-2H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2zM8.5 13.5l2.5 3.01L14.5 12l4.5 6H5l3.5-4.5z"/></symbol>
+    <symbol id="ic-chevron-left" viewBox="0 0 24 24"><path d="M15.41 7.41L14 6l-6 6 6 6 1.41-1.41L10.83 12z"/></symbol>
+    <symbol id="ic-chevron-right" viewBox="0 0 24 24"><path d="M10 6L8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z"/></symbol>
+    <symbol id="ic-groups" viewBox="0 0 24 24"><path d="M16 11c1.66 0 2.99-1.34 2.99-3S17.66 5 16 5c-1.66 0-3 1.34-3 3s1.34 3 3 3zm-8 0c1.66 0 2.99-1.34 2.99-3S9.66 5 8 5C6.34 5 5 6.34 5 8s1.34 3 3 3zm0 2c-2.33 0-7 1.17-7 3.5V19h14v-2.5c0-2.33-4.67-3.5-7-3.5zm8 0c-.29 0-.62.02-.97.05 1.16.84 1.97 1.97 1.97 3.45V19h6v-2.5c0-2.33-4.67-3.5-7-3.5z"/></symbol>
+    <symbol id="ic-grid" viewBox="0 0 24 24"><path d="M4 8h4V4H4v4zm6 12h4v-4h-4v4zm-6 0h4v-4H4v4zm0-6h4v-4H4v4zm6 0h4v-4h-4v4zm6-10v4h4V4h-4zm-6 4h4V4h-4v4zm6 6h4v-4h-4v4zm0 6h4v-4h-4v4z"/></symbol>
+    <symbol id="ic-menu" viewBox="0 0 24 24"><path d="M3 18h18v-2H3v2zm0-5h18v-2H3v2zm0-7v2h18V6H3z"/></symbol>
+    <symbol id="ic-close" viewBox="0 0 24 24"><path d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></symbol>
   </svg>
 
   <!-- NAVBAR -->
@@ -49,18 +55,33 @@
           <small>BY BAXTOR</small>
         </span>
       </a>
-      <nav class="nav-links">
-        <a href="#funciones">Todo lo que incluye</a>
+      <nav class="nav-links" aria-label="Navegación principal">
+        <a href="#todas-las-carreras">Todas las carreras</a>
+        <a href="#funciones">Funciones</a>
         <a href="#aula-virtual">Aula Virtual</a>
         <a href="#mod-estudiante">Módulo Estudiante</a>
         <a href="#demo-vivo">Demo en Vivo</a>
         <a href="#planes">Planes</a>
         <a href="privacidad.html">Privacidad</a>
+      </nav>
+      <div class="nav-right">
         <a class="btn btn-primary btn-sm" href="https://chromewebstore.google.com/detail/dnodagdmddpmgihldccjgeapmhehnfec" target="_blank" rel="noopener noreferrer">
           <svg class="micon micon-sm"><use href="#ic-bolt"/></svg>
           <span>Instalar en Chrome</span>
         </a>
-      </nav>
+        <button type="button" class="menu-toggle" id="menu-toggle" aria-label="Abrir menú de navegación" aria-expanded="false" aria-controls="mobile-drawer">
+          <svg class="micon"><use href="#ic-menu"/></svg>
+        </button>
+      </div>
+    </div>
+    <div class="mobile-drawer" id="mobile-drawer">
+      <a href="#todas-las-carreras">Todas las carreras</a>
+      <a href="#funciones">Todo lo que incluye</a>
+      <a href="#aula-virtual">Aula Virtual</a>
+      <a href="#mod-estudiante">Módulo Estudiante</a>
+      <a href="#demo-vivo">Demo en Vivo</a>
+      <a href="#planes">Planes</a>
+      <a href="privacidad.html">Privacidad</a>
     </div>
   </header>
 
@@ -80,6 +101,7 @@
 
         <div class="hero-badges">
           <span class="trust-chip"><svg class="micon micon-sm"><use href="#ic-shield"/></svg> 100% Local · Cero contraseñas</span>
+          <span class="trust-chip"><svg class="micon micon-sm"><use href="#ic-groups"/></svg> Todas las carreras en SIGEUN</span>
           <span class="trust-chip"><svg class="micon micon-sm"><use href="#ic-moon"/></svg> Modo Oscuro (Alt + D)</span>
           <span class="trust-chip"><svg class="micon micon-sm"><use href="#ic-zip"/></svg> Salvavidas &lt; 30 MB + Drive</span>
           <span class="trust-chip"><svg class="micon micon-sm"><use href="#ic-bolt"/></svg> Actualización automática</span>
@@ -124,14 +146,47 @@
       </div>
     </section>
 
-    <!-- ================= TODO LO QUE INCLUYE SIGEUN+ (12 VISUAL CARDS WITH REAL SCREENSHOTS & NATIVE ICONS) ================= -->
+    <!-- ================= AVISO MASCOTA BAXTOR: COMPATIBLE CON TODAS LAS CARRERAS ================= -->
+    <section class="mascot-section" id="todas-las-carreras">
+      <div class="container">
+        <div class="mascot-banner">
+          <div class="mascot-avatar-wrap">
+            <img src="assets/mascota-baxtor.png" alt="Mascota oficial BAXTOR con audífonos" loading="lazy" />
+            <span class="mascot-badge-name">BAXTOR</span>
+          </div>
+          <div class="mascot-content">
+            <span class="mascot-kicker">
+              <svg class="micon micon-sm"><use href="#ic-groups"/></svg>
+              Compatible con todo el portal SIGEUN
+            </span>
+            <h3>Funciona para <span>todas las carreras</span> y facultades</h3>
+            <p class="mascot-desc">
+              <strong>SIGEUN+</strong> no está limitado a una sola escuela profesional ni ciclo. Si utilizas el portal
+              <strong>SIGEUN</strong> (Aula Virtual o Módulo Estudiante), todas las herramientas se adaptan automáticamente
+              a tu propio plan de estudios, créditos, cursos, trámites y horarios directamente desde tu navegador, sin configuración manual.
+            </p>
+            <div class="career-pills">
+              <span class="career-pill highlight">Ingenierías y Tecnología</span>
+              <span class="career-pill">Gestión y Administración</span>
+              <span class="career-pill">Contabilidad y Economía</span>
+              <span class="career-pill">Ciencias de la Salud</span>
+              <span class="career-pill">Derecho y Educación</span>
+              <span class="career-pill">Ciencias Naturales</span>
+              <span class="career-pill highlight">+ Cualquier carrera en SIGEUN</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= TODO LO QUE INCLUYE SIGEUN+ (CARRUSELES CON FLECHAS) ================= -->
     <section class="section" id="funciones">
       <div class="container">
         <div class="section-eyebrow">
           <span class="eyebrow-pill teal"><svg class="micon micon-sm"><use href="#ic-bolt"/></svg> 12 mejoras integradas con iconos nativos de SIGEUN</span>
         </div>
         <h2 class="section-title">Todo lo que incluye SIGEUN+</h2>
-        <p class="section-sub">Capturas reales de la versión 1.3 funcionando dentro de tu Aula Virtual y Módulo Estudiante, 100% local en tu navegador.</p>
+        <p class="section-sub">Desliza con las flechas para recorrer cada módulo sin saturar la pantalla, o pulsa <em>Ver las 6</em> para desplegar todas las tarjetas.</p>
 
         <div class="module-tabs">
           <button type="button" class="mod-tab active" data-mod-filter="all">
@@ -145,15 +200,31 @@
           </button>
         </div>
 
-        <!-- ==================== AULA VIRTUAL (6 TARJETAS VISUALES) ==================== -->
-        <div id="aula-virtual" data-mod-section="av">
+        <!-- ==================== AULA VIRTUAL (CARRUSEL DE 6 TARJETAS) ==================== -->
+        <div class="module-group" id="aula-virtual" data-mod-section="av" data-carousel="av">
           <div class="module-group-header">
             <span class="module-group-ico"><svg class="micon micon-lg"><use href="#ic-school"/></svg></span>
-            <h3>En tu Aula Virtual</h3>
-            <span>Entregas mayores a 30 MB, semanas en 1 clic, radar de vencimientos y repositorio en MB</span>
+            <div class="module-group-title">
+              <h3>En tu Aula Virtual</h3>
+              <span>Entregas mayores a 30 MB, semanas en 1 clic, radar de vencimientos y repositorio en MB</span>
+            </div>
+            <div class="carousel-controls">
+              <span class="carousel-counter" data-counter>1 / 3</span>
+              <button type="button" class="carousel-arrow" data-prev aria-label="Tarjetas anteriores de Aula Virtual">
+                <svg class="micon micon-lg"><use href="#ic-chevron-left"/></svg>
+              </button>
+              <button type="button" class="carousel-arrow" data-next aria-label="Tarjetas siguientes de Aula Virtual">
+                <svg class="micon micon-lg"><use href="#ic-chevron-right"/></svg>
+              </button>
+              <button type="button" class="carousel-toggle-all" data-toggle-all>
+                <svg class="micon micon-sm"><use href="#ic-grid"/></svg>
+                <span>Ver las 6</span>
+              </button>
+            </div>
           </div>
 
-          <div class="bento-grid">
+          <div class="carousel-viewport" data-viewport>
+            <div class="carousel-track" data-track>
             <!-- AV 1: REAL SCREENSHOT MIS RECURSOS + COMPRIMIR ZIP + DRIVE (>30MB) -->
             <article class="vcard vcard-highlight">
               <div class="vcard-top">
@@ -300,18 +371,36 @@
                 </div>
               </div>
             </article>
+            </div>
           </div>
+          <div class="carousel-dots" data-dots></div>
         </div>
 
-        <!-- ==================== MÓDULO ESTUDIANTE Y GENERAL (6 TARJETAS VISUALES) ==================== -->
-        <div id="mod-estudiante" data-mod-section="est">
+        <!-- ==================== MÓDULO ESTUDIANTE Y GENERAL (CARRUSEL DE 6 TARJETAS) ==================== -->
+        <div class="module-group" id="mod-estudiante" data-mod-section="est" data-carousel="est">
           <div class="module-group-header">
             <span class="module-group-ico blue"><svg class="micon micon-lg"><use href="#ic-campus"/></svg></span>
-            <h3>En tu Módulo Estudiante y General</h3>
-            <span>PPA real, currícula inteligente, trámites en S/, horarios, menú nativo y modo oscuro</span>
+            <div class="module-group-title">
+              <h3>En tu Módulo Estudiante y General</h3>
+              <span>PPA real, currícula inteligente, trámites en S/, horarios, menú nativo y modo oscuro</span>
+            </div>
+            <div class="carousel-controls">
+              <span class="carousel-counter" data-counter>1 / 3</span>
+              <button type="button" class="carousel-arrow" data-prev aria-label="Tarjetas anteriores de Módulo Estudiante">
+                <svg class="micon micon-lg"><use href="#ic-chevron-left"/></svg>
+              </button>
+              <button type="button" class="carousel-arrow" data-next aria-label="Tarjetas siguientes de Módulo Estudiante">
+                <svg class="micon micon-lg"><use href="#ic-chevron-right"/></svg>
+              </button>
+              <button type="button" class="carousel-toggle-all" data-toggle-all>
+                <svg class="micon micon-sm"><use href="#ic-grid"/></svg>
+                <span>Ver las 6</span>
+              </button>
+            </div>
           </div>
 
-          <div class="bento-grid">
+          <div class="carousel-viewport" data-viewport>
+            <div class="carousel-track" data-track>
             <!-- EST 1: REAL SCREENSHOT HISTORIAL PPA -->
             <article class="vcard vcard-highlight">
               <div class="vcard-top">
@@ -448,7 +537,9 @@
                 </div>
               </div>
             </article>
+            </div>
           </div>
+          <div class="carousel-dots" data-dots></div>
         </div>
       </div>
     </section>
@@ -642,6 +733,12 @@
 
         <div class="faq-list">
           <details class="faq-item" open>
+            <summary>¿Funciona para estudiantes de cualquier carrera?</summary>
+            <p>
+              Sí, al 100%. <strong>SIGEUN+</strong> funciona para cualquier estudiante que utilice la plataforma SIGEUN, sin importar su facultad, escuela profesional o ciclo. Todas las herramientas leen automáticamente tu propia estructura de cursos, créditos, notas y plan curricular dentro de tu navegador.
+            </p>
+          </details>
+          <details class="faq-item">
             <summary>¿Es seguro usar SIGEUN+? ¿Tiene acceso a mi contraseña o a mis notas?</summary>
             <p>
               Es 100% seguro y revisado en Chrome Web Store. SIGEUN+ funciona únicamente dentro de tu propio navegador (<code>chrome.storage.local</code>) y <strong>jamás lee, guarda ni envía tu contraseña ni tus datos académicos</strong> a ningún servidor externo. Tus contraseñas siguen manejadas exclusivamente por el Gestor de Contraseñas oficial de Google Chrome.
@@ -671,8 +768,19 @@
   </main>
 
   <!-- LIGHTBOX FOR SCREENSHOTS -->
-  <div class="lightbox" id="lightbox" role="dialog" aria-label="Vista ampliada">
-    <img src="" alt="Captura ampliada SIGEUN+" id="lightbox-img" />
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightbox-caption">
+    <div class="lightbox-box">
+      <div class="lightbox-bar">
+        <span id="lightbox-caption">Captura real SIGEUN+</span>
+        <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Cerrar vista ampliada">
+          <svg class="micon micon-sm"><use href="#ic-close"/></svg>
+          <span>Cerrar</span>
+        </button>
+      </div>
+      <div class="lightbox-body">
+        <img src="" alt="Captura ampliada SIGEUN+" id="lightbox-img" />
+      </div>
+    </div>
   </div>
 
   <footer class="footer">
@@ -696,23 +804,157 @@
 
   <script>
     (function () {
-      // 1. Lightbox zoom on gallery & real screenshot cards
-      const lb = document.getElementById('lightbox');
-      const lbImg = document.getElementById('lightbox-img');
-      document.querySelectorAll('[data-lightbox]').forEach((card) => {
-        card.addEventListener('click', () => {
-          lbImg.src = card.getAttribute('data-lightbox');
-          lb.classList.add('open');
+      // 0. Mobile Navigation Drawer
+      const menuBtn = document.getElementById('menu-toggle');
+      const mobileDrawer = document.getElementById('mobile-drawer');
+      if (menuBtn && mobileDrawer) {
+        menuBtn.addEventListener('click', () => {
+          const open = mobileDrawer.classList.toggle('open');
+          menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
         });
-      });
-      if (lb) {
-        lb.addEventListener('click', () => lb.classList.remove('open'));
-        document.addEventListener('keydown', (e) => {
-          if (e.key === 'Escape') lb.classList.remove('open');
+        mobileDrawer.querySelectorAll('a').forEach((link) => {
+          link.addEventListener('click', () => {
+            mobileDrawer.classList.remove('open');
+            menuBtn.setAttribute('aria-expanded', 'false');
+          });
         });
       }
 
-      // 2. Module Filter Tabs (Ver Todo / Aula Virtual / Módulo Estudiante)
+      // 1. Accessible Lightbox zoom on gallery & real screenshot cards
+      const lb = document.getElementById('lightbox');
+      const lbImg = document.getElementById('lightbox-img');
+      const lbCap = document.getElementById('lightbox-caption');
+      const lbClose = document.getElementById('lightbox-close');
+      let lastTrigger = null;
+      const closeLb = () => {
+        if (!lb || !lb.classList.contains('open')) return;
+        lb.classList.remove('open');
+        if (lastTrigger && typeof lastTrigger.focus === 'function') lastTrigger.focus();
+      };
+      document.querySelectorAll('[data-lightbox]').forEach((card) => {
+        card.addEventListener('click', () => {
+          lastTrigger = card;
+          lbImg.src = card.getAttribute('data-lightbox');
+          const imgInside = card.querySelector('img');
+          const title = (imgInside && imgInside.getAttribute('alt')) || 'Captura real SIGEUN+';
+          lbImg.alt = title;
+          if (lbCap) lbCap.textContent = title;
+          lb.classList.add('open');
+          if (lbClose) lbClose.focus();
+        });
+      });
+      if (lbClose) lbClose.addEventListener('click', closeLb);
+      if (lb) {
+        lb.addEventListener('click', (e) => {
+          if (e.target === lb) closeLb();
+        });
+      }
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') closeLb();
+      });
+
+      // 2. Interactive Feature Carousels (2 cards/slide on desktop, 1 on mobile)
+      const carouselUpdaters = [];
+      document.querySelectorAll('[data-carousel]').forEach((group) => {
+        const viewport = group.querySelector('[data-viewport]');
+        const track = group.querySelector('[data-track]');
+        const cards = Array.from(track.children);
+        const prevBtn = group.querySelector('[data-prev]');
+        const nextBtn = group.querySelector('[data-next]');
+        const counter = group.querySelector('[data-counter]');
+        const dotsWrap = group.querySelector('[data-dots]');
+        const toggleAll = group.querySelector('[data-toggle-all]');
+        const toggleLabel = toggleAll ? toggleAll.querySelector('span') : null;
+
+        let page = 0;
+        let expanded = false;
+
+        const perPage = () => (window.innerWidth <= 920 ? 1 : 2);
+        const totalPages = () => Math.ceil(cards.length / perPage());
+
+        const renderDots = () => {
+          dotsWrap.innerHTML = '';
+          if (expanded) return;
+          const total = totalPages();
+          for (let i = 0; i < total; i++) {
+            const dot = document.createElement('button');
+            dot.type = 'button';
+            dot.className = 'carousel-dot' + (i === page ? ' active' : '');
+            dot.setAttribute('aria-label', 'Ir a página ' + (i + 1));
+            dot.addEventListener('click', () => {
+              page = i;
+              update();
+            });
+            dotsWrap.appendChild(dot);
+          }
+        };
+
+        const update = () => {
+          const total = totalPages();
+          if (page >= total) page = total - 1;
+          if (page < 0) page = 0;
+
+          if (expanded) {
+            viewport.classList.add('is-expanded');
+            prevBtn.style.display = 'none';
+            nextBtn.style.display = 'none';
+            counter.textContent = cards.length + ' / ' + cards.length;
+            if (toggleLabel) toggleLabel.textContent = 'Modo carrusel';
+          } else {
+            viewport.classList.remove('is-expanded');
+            prevBtn.style.display = '';
+            nextBtn.style.display = '';
+            const cardW = cards[0].getBoundingClientRect().width;
+            if (cardW > 0) {
+              const gap = 20;
+              const offset = page * perPage() * (cardW + gap);
+              track.style.transform = 'translateX(-' + offset + 'px)';
+            }
+            prevBtn.disabled = page === 0;
+            nextBtn.disabled = page >= total - 1;
+            counter.textContent = (page + 1) + ' / ' + total;
+            if (toggleLabel) toggleLabel.textContent = 'Ver las ' + cards.length;
+          }
+          renderDots();
+        };
+
+        prevBtn.addEventListener('click', () => {
+          if (page > 0) {
+            page--;
+            update();
+          }
+        });
+        nextBtn.addEventListener('click', () => {
+          if (page < totalPages() - 1) {
+            page++;
+            update();
+          }
+        });
+        if (toggleAll) {
+          toggleAll.addEventListener('click', () => {
+            expanded = !expanded;
+            update();
+          });
+        }
+
+        // Touch swipe support
+        let startX = 0;
+        viewport.addEventListener('touchstart', (e) => { startX = e.touches[0].clientX; }, { passive: true });
+        viewport.addEventListener('touchend', (e) => {
+          if (expanded) return;
+          const dx = e.changedTouches[0].clientX - startX;
+          if (Math.abs(dx) > 45) {
+            if (dx < 0 && page < totalPages() - 1) { page++; update(); }
+            if (dx > 0 && page > 0) { page--; update(); }
+          }
+        }, { passive: true });
+
+        window.addEventListener('resize', update);
+        carouselUpdaters.push(update);
+        update();
+      });
+
+      // 3. Module Filter Tabs (Ver Todo / Aula Virtual / Módulo Estudiante)
       const modTabs = document.querySelectorAll('[data-mod-filter]');
       const modSections = document.querySelectorAll('[data-mod-section]');
       modTabs.forEach((btn) => {
@@ -723,6 +965,7 @@
           modSections.forEach((sec) => {
             sec.style.display = f === 'all' || sec.getAttribute('data-mod-section') === f ? 'block' : 'none';
           });
+          requestAnimationFrame(() => carouselUpdaters.forEach((fn) => fn()));
         });
       });
 
