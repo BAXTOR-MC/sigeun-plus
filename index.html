@@ -6,7 +6,7 @@
   <title>SIGEUN+ Asistente Estudiantil v1.3 — by BAXTOR</title>
   <meta name="description" content="Potencia tu Aula Virtual y Módulo Estudiante en SIGEUN: Salvavidas Anti-30 MB y Drive Rápido, Radar de Tareas, PPA, Currícula Inteligente, Trámites, Simulador de Notas, Horario PNG/.ics y Modo Oscuro." />
   <link rel="icon" type="image/png" href="assets/logo.png" />
-  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="styles.css?v=1.3.2" />
 </head>
 <body>
   <!-- SVG Sprite with exact SIGEUN Material Design Icons (<mat-icon> set) -->
@@ -151,7 +151,7 @@
       <div class="container">
         <div class="mascot-banner">
           <div class="mascot-avatar-wrap">
-            <img src="assets/mascota-baxtor.png" alt="Mascota oficial BAXTOR con audífonos" loading="lazy" />
+            <img src="assets/mascota-baxtor.png?v=2" alt="Mascota oficial BAXTOR con audífonos" loading="lazy" />
             <span class="mascot-badge-name">BAXTOR</span>
           </div>
           <div class="mascot-content">
@@ -209,13 +209,7 @@
               <span>Entregas mayores a 30 MB, semanas en 1 clic, radar de vencimientos y repositorio en MB</span>
             </div>
             <div class="carousel-controls">
-              <span class="carousel-counter" data-counter>1 / 3</span>
-              <button type="button" class="carousel-arrow" data-prev aria-label="Tarjetas anteriores de Aula Virtual">
-                <svg class="micon micon-lg"><use href="#ic-chevron-left"/></svg>
-              </button>
-              <button type="button" class="carousel-arrow" data-next aria-label="Tarjetas siguientes de Aula Virtual">
-                <svg class="micon micon-lg"><use href="#ic-chevron-right"/></svg>
-              </button>
+              <span class="carousel-counter" data-counter>1 / 6</span>
               <button type="button" class="carousel-toggle-all" data-toggle-all>
                 <svg class="micon micon-sm"><use href="#ic-grid"/></svg>
                 <span>Ver las 6</span>
@@ -223,8 +217,12 @@
             </div>
           </div>
 
-          <div class="carousel-viewport" data-viewport>
-            <div class="carousel-track" data-track>
+          <div class="carousel-stage" data-stage>
+            <button type="button" class="carousel-arrow prev" data-prev aria-label="Tarjeta anterior de Aula Virtual">
+              <svg class="micon micon-lg"><use href="#ic-chevron-left"/></svg>
+            </button>
+            <div class="carousel-viewport" data-viewport>
+              <div class="carousel-track" data-track>
             <!-- AV 1: REAL SCREENSHOT MIS RECURSOS + COMPRIMIR ZIP + DRIVE (>30MB) -->
             <article class="vcard vcard-highlight">
               <div class="vcard-top">
@@ -371,7 +369,11 @@
                 </div>
               </div>
             </article>
+              </div>
             </div>
+            <button type="button" class="carousel-arrow next" data-next aria-label="Tarjeta siguiente de Aula Virtual">
+              <svg class="micon micon-lg"><use href="#ic-chevron-right"/></svg>
+            </button>
           </div>
           <div class="carousel-dots" data-dots></div>
         </div>
@@ -385,13 +387,7 @@
               <span>PPA real, currícula inteligente, trámites en S/, horarios, menú nativo y modo oscuro</span>
             </div>
             <div class="carousel-controls">
-              <span class="carousel-counter" data-counter>1 / 3</span>
-              <button type="button" class="carousel-arrow" data-prev aria-label="Tarjetas anteriores de Módulo Estudiante">
-                <svg class="micon micon-lg"><use href="#ic-chevron-left"/></svg>
-              </button>
-              <button type="button" class="carousel-arrow" data-next aria-label="Tarjetas siguientes de Módulo Estudiante">
-                <svg class="micon micon-lg"><use href="#ic-chevron-right"/></svg>
-              </button>
+              <span class="carousel-counter" data-counter>1 / 6</span>
               <button type="button" class="carousel-toggle-all" data-toggle-all>
                 <svg class="micon micon-sm"><use href="#ic-grid"/></svg>
                 <span>Ver las 6</span>
@@ -399,8 +395,12 @@
             </div>
           </div>
 
-          <div class="carousel-viewport" data-viewport>
-            <div class="carousel-track" data-track>
+          <div class="carousel-stage" data-stage>
+            <button type="button" class="carousel-arrow prev" data-prev aria-label="Tarjeta anterior de Módulo Estudiante">
+              <svg class="micon micon-lg"><use href="#ic-chevron-left"/></svg>
+            </button>
+            <div class="carousel-viewport" data-viewport>
+              <div class="carousel-track" data-track>
             <!-- EST 1: REAL SCREENSHOT HISTORIAL PPA -->
             <article class="vcard vcard-highlight">
               <div class="vcard-top">
@@ -537,7 +537,11 @@
                 </div>
               </div>
             </article>
+              </div>
             </div>
+            <button type="button" class="carousel-arrow next" data-next aria-label="Tarjeta siguiente de Módulo Estudiante">
+              <svg class="micon micon-lg"><use href="#ic-chevron-right"/></svg>
+            </button>
           </div>
           <div class="carousel-dots" data-dots></div>
         </div>
@@ -853,9 +857,10 @@
         if (e.key === 'Escape') closeLb();
       });
 
-      // 2. Interactive Feature Carousels (2 cards/slide on desktop, 1 on mobile)
+      // 2. Interactive Coverflow Feature Carousels (1 center card + peeking left & right cards + overlay arrows)
       const carouselUpdaters = [];
       document.querySelectorAll('[data-carousel]').forEach((group) => {
+        const stage = group.querySelector('[data-stage]');
         const viewport = group.querySelector('[data-viewport]');
         const track = group.querySelector('[data-track]');
         const cards = Array.from(track.children);
@@ -866,23 +871,32 @@
         const toggleAll = group.querySelector('[data-toggle-all]');
         const toggleLabel = toggleAll ? toggleAll.querySelector('span') : null;
 
-        let page = 0;
+        let idx = 0;
         let expanded = false;
+        const total = cards.length;
 
-        const perPage = () => (window.innerWidth <= 920 ? 1 : 2);
-        const totalPages = () => Math.ceil(cards.length / perPage());
+        const syncHeight = () => {
+          if (expanded) {
+            track.style.height = '';
+            return;
+          }
+          const active = cards[idx];
+          if (active) {
+            const h = active.offsetHeight;
+            if (h > 0) track.style.height = (h + 12) + 'px';
+          }
+        };
 
         const renderDots = () => {
           dotsWrap.innerHTML = '';
           if (expanded) return;
-          const total = totalPages();
           for (let i = 0; i < total; i++) {
             const dot = document.createElement('button');
             dot.type = 'button';
-            dot.className = 'carousel-dot' + (i === page ? ' active' : '');
-            dot.setAttribute('aria-label', 'Ir a página ' + (i + 1));
+            dot.className = 'carousel-dot' + (i === idx ? ' active' : '');
+            dot.setAttribute('aria-label', 'Ver tarjeta ' + (i + 1) + ' de ' + total);
             dot.addEventListener('click', () => {
-              page = i;
+              idx = i;
               update();
             });
             dotsWrap.appendChild(dot);
@@ -890,45 +904,55 @@
         };
 
         const update = () => {
-          const total = totalPages();
-          if (page >= total) page = total - 1;
-          if (page < 0) page = 0;
-
           if (expanded) {
-            viewport.classList.add('is-expanded');
-            prevBtn.style.display = 'none';
-            nextBtn.style.display = 'none';
-            counter.textContent = cards.length + ' / ' + cards.length;
+            stage.classList.add('is-expanded');
+            counter.textContent = total + ' / ' + total;
             if (toggleLabel) toggleLabel.textContent = 'Modo carrusel';
-          } else {
-            viewport.classList.remove('is-expanded');
-            prevBtn.style.display = '';
-            nextBtn.style.display = '';
-            const cardW = cards[0].getBoundingClientRect().width;
-            if (cardW > 0) {
-              const gap = 20;
-              const offset = page * perPage() * (cardW + gap);
-              track.style.transform = 'translateX(-' + offset + 'px)';
-            }
-            prevBtn.disabled = page === 0;
-            nextBtn.disabled = page >= total - 1;
-            counter.textContent = (page + 1) + ' / ' + total;
-            if (toggleLabel) toggleLabel.textContent = 'Ver las ' + cards.length;
+            track.style.height = '';
+            renderDots();
+            return;
           }
+
+          stage.classList.remove('is-expanded');
+          const prevIdx = (idx - 1 + total) % total;
+          const nextIdx = (idx + 1) % total;
+
+          cards.forEach((card, i) => {
+            card.classList.remove('is-active', 'is-prev', 'is-next', 'is-hidden');
+            if (i === idx) card.classList.add('is-active');
+            else if (i === prevIdx) card.classList.add('is-prev');
+            else if (i === nextIdx) card.classList.add('is-next');
+            else card.classList.add('is-hidden');
+          });
+
+          counter.textContent = (idx + 1) + ' / ' + total;
+          if (toggleLabel) toggleLabel.textContent = 'Ver las ' + total;
           renderDots();
+          requestAnimationFrame(syncHeight);
         };
 
-        prevBtn.addEventListener('click', () => {
-          if (page > 0) {
-            page--;
+        // Click peeking left/right card to bring it to center
+        cards.forEach((card, i) => {
+          card.addEventListener('click', (e) => {
+            if (expanded || i === idx) return;
+            e.preventDefault();
+            e.stopPropagation();
+            idx = i;
             update();
-          }
+          });
+          // Re-sync height when lazy images inside cards finish loading
+          card.querySelectorAll('img').forEach((img) => {
+            if (!img.complete) img.addEventListener('load', syncHeight);
+          });
+        });
+
+        prevBtn.addEventListener('click', () => {
+          idx = (idx - 1 + total) % total;
+          update();
         });
         nextBtn.addEventListener('click', () => {
-          if (page < totalPages() - 1) {
-            page++;
-            update();
-          }
+          idx = (idx + 1) % total;
+          update();
         });
         if (toggleAll) {
           toggleAll.addEventListener('click', () => {
@@ -944,12 +968,12 @@
           if (expanded) return;
           const dx = e.changedTouches[0].clientX - startX;
           if (Math.abs(dx) > 45) {
-            if (dx < 0 && page < totalPages() - 1) { page++; update(); }
-            if (dx > 0 && page > 0) { page--; update(); }
+            idx = dx < 0 ? (idx + 1) % total : (idx - 1 + total) % total;
+            update();
           }
         }, { passive: true });
 
-        window.addEventListener('resize', update);
+        window.addEventListener('resize', syncHeight);
         carouselUpdaters.push(update);
         update();
       });
